@@ -1,0 +1,76 @@
+name: ⏰ Despertador da execução diária
+
+# O agendador do GitHub atrasa os crons deste repositório em horas (3h em
+# outubro, 9h no fim de novembro) e às vezes descarta o dia inteiro (01/12).
+# Aqui há vários crons espalhados pela tarde e pela noite: seja qual for o
+# atraso, o primeiro que acordar a até ~5h40 do alvo (02:50 UTC) dorme até lá
+# e dispara a execução diária por workflow_dispatch, que começa na hora.
+# Os que acordam cedo demais saem em segundos; os que acordam depois do alvo
+# disparam na hora, se o dia ainda não rodou. A lógica está em
+# scripts/despertador.py (com testes). Os crons do executar_diario.yml
+# continuam como reserva; o job 'verificar' de lá impede execução dupla.
+# Repo público: minutos ilimitados, então dormir no runner não custa nada.
+
+on:
+  schedule:
+    - cron: '11 15 * * 1-5'
+    - cron: '11 17 * * 1-5'
+    - cron: '11 19 * * 1-5'
+    - cron: '11 21 * * 1-5'
+    - cron: '11 23 * * 1-5'
+    - cron: '11 1 * * 2-6'
+  workflow_dispatch:
+    inputs:
+      disparar_agora:
+        description: 'Disparar já, sem esperar o horário (teste)'
+        type: boolean
+        default: false
+
+# Um despertador por vez: o seguinte só começa quando o anterior termina e
+# então vê que o dia já foi disparado.
+concurrency:
+  group: despertador
+  cancel-in-progress: false
+
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: 📥 Checkout
+        uses: actions/checkout@v4
+
+      - name: 🧮 Decidir
+        id: decidir
+        run: |
+          if [[ "${{ github.event.inputs.disparar_agora }}" == "true" ]]; then
+            echo "acao=disparar" >> "$GITHUB_OUTPUT"
+            echo "segundos=0" >> "$GITHUB_OUTPUT"
+          else
+            python3 scripts/despertador.py | tee -a "$GITHUB_OUTPUT"
+          fi
+
+      - name: 😴 Dormir até o horário
+        if: steps.decidir.outputs.acao == 'esperar'
+        run: |
+          echo "Acordei às $(date -u +%H:%M) UTC; durmo ${{ steps.decidir.outputs.segundos }} s"
+          sleep ${{ steps.decidir.outputs.segundos }}
+
+      - name: 🚀 Disparar a execução diária
+        if: steps.decidir.outputs.acao != 'sair'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          HOJE=$(date -u +%Y-%m-%d)
+          JA=$(gh run list --workflow=executar_diario.yml --limit 20 \
+            --json status,conclusion,createdAt \
+            --jq "[.[] | select(.createdAt | startswith(\"$HOJE\")) | select(.status == \"in_progress\" or .status == \"queued\" or .conclusion == \"success\")] | length")
+          if [[ "$JA" -gt 0 && "${{ github.event.inputs.disparar_agora }}" != "true" ]]; then
+            echo "⏭️  A execução de hoje ($HOJE) já está em curso ou concluída"
+            exit 0
+          fi
+          gh workflow run executar_diario.yml --ref main -f enviar_email=true
+          echo "✅ Execução diária disparada às $(date -u +%H:%M) UTC"
