@@ -1,16 +1,16 @@
 {
-  "last_processed_date": "2026-11-27",
+  "last_processed_date": "2026-11-30",
   "learned": {
     "FEARFUL": {
-      "RET_UP": -0.00020101470012293205,
+      "RET_UP": -0.001143286684986706,
       "RET_DOWN": 0.02015701782552887,
-      "VOL_SPIKE": 0.016444378440997644,
-      "VIX_SPIKE": 0.014641977815251301,
-      "STREAK_UP": -0.00192002046035894,
+      "VOL_SPIKE": 0.010138757996109605,
+      "VIX_SPIKE": 0.00644268833738588,
+      "STREAK_UP": -0.007868718993272183,
       "STREAK_DOWN": 0.03135336460109364,
-      "ANOMALY": 0.042518708698961113,
-      "DISAGREEMENT": 0.02588008775301476,
-      "CALM_STREAK": 0.030246822045452794
+      "ANOMALY": 0.027646962366678005,
+      "DISAGREEMENT": 0.01661572118536299,
+      "CALM_STREAK": 0.028759647412224483
     },
     "EUPHORIC": {
       "RET_UP": 0.0008816266576020695,
@@ -24,30 +24,13 @@
       "CALM_STREAK": -0.005210847823902502
     }
   },
-  "pending": [
-    {
-      "date": "2026-11-24",
-      "pool": "FEARFUL",
-      "eligibility": {
-        "RET_UP": 0.06335987474573312,
-        "RET_DOWN": 0.0,
-        "VOL_SPIKE": 0.42400000000000004,
-        "VIX_SPIKE": 0.5513333333333333,
-        "STREAK_UP": 0.4,
-        "STREAK_DOWN": 0.0,
-        "ANOMALY": 1.0,
-        "DISAGREEMENT": 0.6229508196721312,
-        "CALM_STREAK": 0.1
-      }
-    }
-  ],
+  "pending": [],
   "recent_alertas": [
     false,
     false,
     false,
     false,
     false,
-    false,
     true,
     true,
     false,
@@ -55,19 +38,11 @@
     true,
     false,
     true,
+    false,
     false,
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-10-12",
-      "mood": {
-        "CALM": 0.458175844698613,
-        "FEARFUL": 0.0,
-        "EUPHORIC": 0.4300842114019795,
-        "CONFUSED": 0.25585376040312763
-      }
-    },
     {
       "date": "2026-10-14",
       "mood": {
@@ -327,6 +302,15 @@
         "FEARFUL": 0.41364444218713514,
         "EUPHORIC": 0.38563872440840596,
         "CONFUSED": 0.40392751069209876
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.16676117974044938,
+        "EUPHORIC": 0.0,
+        "CONFUSED": 0.2698172069550311
       }
     }
   ]
