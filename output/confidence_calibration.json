@@ -2,26 +2,26 @@
   "d1": {
     "tipo": "encolhimento",
     "lambda": 0.0,
-    "n": 8571,
-    "n_dias": 17,
-    "brier_raw": 0.2891,
+    "n": 8592,
+    "n_dias": 19,
+    "brier_raw": 0.289,
     "brier_calibrated": 0.25
   },
   "d2": {
     "tipo": "encolhimento",
-    "lambda": 0.0221,
-    "n": 8567,
+    "lambda": 0.0224,
+    "n": 8568,
     "n_dias": 17,
-    "brier_raw": 0.2876,
+    "brier_raw": 0.2875,
     "brier_calibrated": 0.25
   },
   "d3": {
     "tipo": "encolhimento",
     "lambda": 0.0,
-    "n": 7945,
-    "n_dias": 16,
-    "brier_raw": 0.3003,
+    "n": 7968,
+    "n_dias": 17,
+    "brier_raw": 0.2999,
     "brier_calibrated": 0.25
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

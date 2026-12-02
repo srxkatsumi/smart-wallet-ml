@@ -1,20 +1,20 @@
 {
   "d1": {
     "ready": false,
-    "n": 8571,
-    "n_dias": 17,
-    "needed": 3
+    "n": 8592,
+    "n_dias": 19,
+    "needed": 1
   },
   "d2": {
     "ready": false,
-    "n": 8567,
+    "n": 8568,
     "n_dias": 17,
     "needed": 3
   },
   "d3": {
     "ready": false,
-    "n": 7945,
-    "n_dias": 16,
-    "needed": 4
+    "n": 7968,
+    "n_dias": 17,
+    "needed": 3
   }
 }
