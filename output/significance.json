@@ -1,19 +1,26 @@
 {
   "d1": {
-    "ready": false,
-    "n": 8592,
-    "n_dias": 19,
-    "needed": 1
+    "ready": true,
+    "n": 9210,
+    "k": 4623,
+    "acc": 0.502,
+    "n_dias": 20,
+    "p": 0.6334,
+    "ci_lo": 0.4232,
+    "ci_hi": 0.555,
+    "sig": false,
+    "acc_mov_relevante": 0.5044,
+    "n_mov_relevante": 6025
   },
   "d2": {
     "ready": false,
-    "n": 8568,
-    "n_dias": 17,
-    "needed": 3
+    "n": 8588,
+    "n_dias": 18,
+    "needed": 2
   },
   "d3": {
     "ready": false,
-    "n": 7968,
+    "n": 8566,
     "n_dias": 17,
     "needed": 3
   }

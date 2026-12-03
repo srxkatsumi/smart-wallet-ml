@@ -1,19 +1,26 @@
 {
   "d1": {
-    "ready": false,
-    "n": 8591,
-    "n_dias": 19,
-    "needed": 1
+    "ready": true,
+    "n": 9209,
+    "mae_champion": 0.03069,
+    "mae_challenger": 0.021776,
+    "dm_statistic": -3.0903,
+    "dm_p": 0.006,
+    "sig": true,
+    "challenger_wins": true,
+    "dir_acc_champion": 0.496,
+    "dir_acc_challenger": 0.4805,
+    "guardrail_mae_ok": true
   },
   "d2": {
     "ready": false,
-    "n": 8567,
-    "n_dias": 17,
-    "needed": 3
+    "n": 8587,
+    "n_dias": 18,
+    "needed": 2
   },
   "d3": {
     "ready": false,
-    "n": 7967,
+    "n": 8565,
     "n_dias": 17,
     "needed": 3
   }
