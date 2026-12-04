@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-12-02",
+  "last_processed_date": "2026-12-03",
   "learned": {
     "FEARFUL": {
       "RET_UP": 0.16140030472334255,
@@ -29,7 +29,6 @@
     false,
     false,
     false,
-    false,
     true,
     true,
     false,
@@ -37,21 +36,13 @@
     true,
     false,
     true,
+    false,
     false,
     false,
     false,
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-10-19",
-      "mood": {
-        "CALM": 0.0,
-        "FEARFUL": 0.08645032896371543,
-        "EUPHORIC": 0.0,
-        "CONFUSED": 0.0
-      }
-    },
     {
       "date": "2026-10-20",
       "mood": {
@@ -311,6 +302,15 @@
         "FEARFUL": 0.19096002056749656,
         "EUPHORIC": 0.3955254267702029,
         "CONFUSED": 0.15051434989128484
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.280600092514899,
+        "EUPHORIC": 0.4381993148327677,
+        "CONFUSED": 0.3813741230984613
       }
     }
   ]

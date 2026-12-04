@@ -1,27 +1,34 @@
 {
   "d1": {
     "ready": true,
-    "n": 9209,
-    "mae_champion": 0.03069,
-    "mae_challenger": 0.021776,
-    "dm_statistic": -3.0903,
-    "dm_p": 0.006,
+    "n": 9828,
+    "mae_champion": 0.030179,
+    "mae_challenger": 0.021506,
+    "dm_statistic": -3.0581,
+    "dm_p": 0.0062,
     "sig": true,
     "challenger_wins": true,
-    "dir_acc_champion": 0.496,
-    "dir_acc_challenger": 0.4805,
+    "dir_acc_champion": 0.4942,
+    "dir_acc_challenger": 0.4833,
     "guardrail_mae_ok": true
   },
   "d2": {
-    "ready": false,
-    "n": 8587,
-    "n_dias": 18,
-    "needed": 2
+    "ready": true,
+    "n": 9207,
+    "mae_champion": 0.03942,
+    "mae_challenger": 0.029264,
+    "dm_statistic": -1.7907,
+    "dm_p": 0.0893,
+    "sig": false,
+    "challenger_wins": false,
+    "dir_acc_champion": 0.4901,
+    "dir_acc_challenger": 0.5184,
+    "guardrail_mae_ok": true
   },
   "d3": {
     "ready": false,
-    "n": 8565,
-    "n_dias": 17,
-    "needed": 3
+    "n": 8587,
+    "n_dias": 19,
+    "needed": 1
   }
 }
