@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-12-03",
+  "last_processed_date": "2026-12-04",
   "learned": {
     "FEARFUL": {
       "RET_UP": -0.001143286684986706,
@@ -24,11 +24,26 @@
       "CALM_STREAK": -0.005210847823902502
     }
   },
-  "pending": [],
+  "pending": [
+    {
+      "date": "2026-12-04",
+      "pool": "FEARFUL",
+      "eligibility": {
+        "RET_UP": 0.0,
+        "RET_DOWN": 0.12915002463928515,
+        "VOL_SPIKE": 0.27599999999999997,
+        "VIX_SPIKE": 0.5796666666666667,
+        "STREAK_UP": 0.0,
+        "STREAK_DOWN": 0.2,
+        "ANOMALY": 1.0,
+        "DISAGREEMENT": 0.505654281098546,
+        "CALM_STREAK": 0.5
+      }
+    }
+  ],
   "recent_alertas": [
     false,
     false,
-    false,
     true,
     true,
     false,
@@ -40,18 +55,10 @@
     false,
     false,
     false,
-    false
+    false,
+    true
   ],
   "mood_history": [
-    {
-      "date": "2026-10-16",
-      "mood": {
-        "CALM": 0.0,
-        "FEARFUL": 0.5772531842755758,
-        "EUPHORIC": 0.34374514490925095,
-        "CONFUSED": 0.2480494776538493
-      }
-    },
     {
       "date": "2026-10-19",
       "mood": {
@@ -311,6 +318,15 @@
         "FEARFUL": 0.1941697464836912,
         "EUPHORIC": 0.038314568128458674,
         "CONFUSED": 0.3363755443363322
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.6621691260110697,
+        "EUPHORIC": 0.0,
+        "CONFUSED": 0.2698172069550311
       }
     }
   ]

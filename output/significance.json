@@ -1,33 +1,33 @@
 {
   "d1": {
     "ready": true,
-    "n": 9829,
-    "k": 4922,
-    "acc": 0.5008,
+    "n": 10428,
+    "k": 5199,
+    "acc": 0.4986,
     "n_dias": 21,
-    "p": 0.7011,
-    "ci_lo": 0.4228,
-    "ci_hi": 0.5457,
+    "p": 0.7207,
+    "ci_lo": 0.421,
+    "ci_hi": 0.5439,
     "sig": false,
-    "acc_mov_relevante": 0.5032,
-    "n_mov_relevante": 6367
+    "acc_mov_relevante": 0.4999,
+    "n_mov_relevante": 6758
   },
   "d2": {
     "ready": true,
-    "n": 9208,
-    "k": 4547,
-    "acc": 0.4938,
+    "n": 9806,
+    "k": 4806,
+    "acc": 0.4901,
     "n_dias": 20,
-    "p": 0.1562,
-    "ci_lo": 0.4655,
-    "ci_hi": 0.6024,
+    "p": 0.2772,
+    "ci_lo": 0.4539,
+    "ci_hi": 0.5834,
     "sig": false,
-    "acc_mov_relevante": 0.4858,
-    "n_mov_relevante": 6315
+    "acc_mov_relevante": 0.4834,
+    "n_mov_relevante": 6657
   },
   "d3": {
     "ready": false,
-    "n": 8588,
+    "n": 9187,
     "n_dias": 19,
     "needed": 1
   }
