@@ -1,16 +1,16 @@
 {
-  "last_processed_date": "2026-12-08",
+  "last_processed_date": "2026-12-09",
   "learned": {
     "FEARFUL": {
       "RET_UP": 0.16140030472334255,
-      "RET_DOWN": -0.39218235711698113,
-      "VOL_SPIKE": -0.04392412582186764,
-      "VIX_SPIKE": 0.08200635398372737,
+      "RET_DOWN": -0.3920958980725351,
+      "VOL_SPIKE": -0.04381093188340828,
+      "VIX_SPIKE": 0.08224408859602304,
       "STREAK_UP": 0.08263873716469715,
-      "STREAK_DOWN": -0.15514799085950418,
-      "ANOMALY": 0.43790381897265335,
-      "DISAGREEMENT": 0.024788739018577702,
-      "CALM_STREAK": 0.05123478578544887
+      "STREAK_DOWN": -0.1550659662664177,
+      "ANOMALY": 0.4383139419380858,
+      "DISAGREEMENT": 0.02506215432886601,
+      "CALM_STREAK": 0.0514398472681651
     },
     "EUPHORIC": {
       "RET_UP": 0.02181505192011323,
@@ -24,26 +24,9 @@
       "CALM_STREAK": -0.050566831893919625
     }
   },
-  "pending": [
-    {
-      "date": "2026-12-04",
-      "pool": "FEARFUL",
-      "eligibility": {
-        "RET_UP": 0.0,
-        "RET_DOWN": 0.21081249218728448,
-        "VOL_SPIKE": 0.27599999999999997,
-        "VIX_SPIKE": 0.5796666666666667,
-        "STREAK_UP": 0.0,
-        "STREAK_DOWN": 0.2,
-        "ANOMALY": 1.0,
-        "DISAGREEMENT": 0.6666666666666667,
-        "CALM_STREAK": 0.5
-      }
-    }
-  ],
+  "pending": [],
   "recent_alertas": [
     true,
-    true,
     false,
     true,
     true,
@@ -55,19 +38,11 @@
     false,
     false,
     true,
+    false,
     false,
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-10-23",
-      "mood": {
-        "CALM": 0.0,
-        "FEARFUL": 0.3348966307664805,
-        "EUPHORIC": 0.0,
-        "CONFUSED": 0.0
-      }
-    },
     {
       "date": "2026-10-26",
       "mood": {
@@ -327,6 +302,15 @@
         "FEARFUL": 0.12927258360605834,
         "EUPHORIC": 0.0,
         "CONFUSED": 0.08645032896371543
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.0,
+        "EUPHORIC": 0.02499479296842069,
+        "CONFUSED": 0.2464847131099327
       }
     }
   ]
