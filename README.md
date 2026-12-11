@@ -26,6 +26,8 @@ The answer so far is the most useful part of the project: **short-term direction
 
 A well-measured negative result is a result. The project keeps the direction forecasts running (they are cheap and they keep the evaluation honest), shows them calibrated to what the data supports, and is shifting its emphasis toward risk and volatility, where there is evidence.
 
+**Next verdict: [pre-registered plan](evaluation/preregistro.py).** Registered on 2026-12-11, before the data: four hypotheses (live direction, volatility on a replication with new assets, live large move), Holm across them, 70 sessions, no early stopping. Live verdict around 2027-03-20.
+
 ---
 
 ## How it works

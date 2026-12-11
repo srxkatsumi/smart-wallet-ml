@@ -353,7 +353,8 @@ def _html_volatilidade(volat: dict | None) -> str:
                       + "<br>".join(linhas) + '</div>')
     corpo = "".join(partes) + (
         f'<div style="margin-top:8px;font-size:10.5px;color:#a8a39a;line-height:1.6">No backtest de 2 anos a logística teve BSS +1,4% e AUC 0,61, '
-        f'mas p corrigido 0,146; aqui é a confirmação com dados novos. Com {MIN_DIAS} dias vai para o Jinshi.</div>')
+        f'mas p corrigido 0,146; aqui é a confirmação com dados novos. Desde 11/12/2026 roda nos ~600 ativos públicos; '
+        f'o veredito é o do plano pré-registrado (H4), com 70 pregões, sem parada antecipada.</div>')
     return _secao("Volatilidade ao vivo", "O tamanho do movimento é previsível onde a direção não é?", corpo, "#f6f3eb")
 
 

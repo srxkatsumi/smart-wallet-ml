@@ -44,3 +44,23 @@ def test_validar_preenche_o_realizado_com_os_precos_seguintes():
     assert out.loc[0, "rv5"] == pytest.approx(np.sqrt(0.03 ** 2 / 5))
     p = V.placar(out)
     assert p["grande"]["n"] == 1 and "vol5" in p
+
+
+def test_run_no_universo_sem_privados_e_sem_repetir(tmp_path, monkeypatch):
+    monkeypatch.setattr(V, "VOL_LOG", tmp_path / "vol.csv")
+    df = _df()
+    res = {t: {"df": df, "last_date": df.index[-1]} for t in ["AAA", "BBB", "PRIV"]}
+    r = V.run_volatilidade(res, ["AAA", "AAA", "BBB", "PRIV"], "2026-12-10", excluir={"PRIV"})
+    assert set(r["hoje"]) == {"AAA", "BBB"}
+    log = pd.read_csv(tmp_path / "vol.csv")
+    assert sorted(log["ticker"]) == ["AAA", "BBB"]
+    V.run_volatilidade(res, ["AAA", "BBB", "PRIV"], "2026-12-10", excluir={"PRIV"})
+    assert len(pd.read_csv(tmp_path / "vol.csv")) == 2
+
+
+def test_ativo_com_erro_nao_derruba_os_outros(tmp_path, monkeypatch):
+    monkeypatch.setattr(V, "VOL_LOG", tmp_path / "vol.csv")
+    df = _df()
+    ruim = df.drop(columns=["ATR14"])
+    res = {"AAA": {"df": df, "last_date": df.index[-1]}, "RUIM": {"df": ruim, "last_date": df.index[-1]}}
+    assert set(V.run_volatilidade(res, ["RUIM", "AAA"], "2026-12-10")["hoje"]) == {"AAA"}

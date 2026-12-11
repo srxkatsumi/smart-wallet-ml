@@ -10,7 +10,10 @@ Origem: scripts/estudo_volatilidade.py, walk-forward de ~2 anos na carteira.
     variância média histórica (QLIKE 5-10% menor, duas metades); GARCH e HAR
     não bateram a EWMA. Registrada para acompanhar se isso se mantém.
 
-Cada dia, por ativo da carteira:
+Cada dia, por ativo do universo público (carteira + watchlist, sem os ativos
+privados), desde 11/12/2026; antes disso só os 6 ETFs da carteira. Com 6 ativos
+o veredito levaria anos (cálculo de poder em evaluation/preregistro.py); com ~600, cerca
+de 70 pregões.
   p_grande        probabilidade de |r(t+1)| > ATR14/preço (logística)
   p_base          taxa de base do ativo no treino (a referência)
   atr_pct         o limiar usado
@@ -83,9 +86,9 @@ def validar(log: pd.DataFrame, precos: dict[str, pd.Series]) -> pd.DataFrame:
     """Preenche o realizado quando os pregões seguintes à ref_date já existem."""
     if log.empty:
         return log
-    for i, row in log.iterrows():
-        if pd.notna(row.get("rv5")):
-            continue
+    pendentes = log.index[log["rv5"].isna()] if "rv5" in log else log.index
+    for i in pendentes:
+        row = log.loc[i]
         c = precos.get(row["ticker"])
         if c is None:
             continue
@@ -132,19 +135,30 @@ def placar(log: pd.DataFrame) -> dict:
     return out
 
 
-def run_volatilidade(resultados_ml: dict, carteira: list, pred_date: str) -> dict:
+def run_volatilidade(resultados_ml: dict, universo: list, pred_date: str,
+                     excluir: set[str] | None = None) -> dict:
+    """universo: tickers a prever; excluir: tickers que nunca entram no log (privados)."""
+    excluir = set(excluir or ())
+    universo = [t for t in dict.fromkeys(universo) if t not in excluir]
     log = pd.read_csv(VOL_LOG, low_memory=False) if VOL_LOG.exists() else pd.DataFrame(columns=_COLS)
-    precos = {t: resultados_ml[t]["df"]["Close"] for t in carteira
+    if excluir and not log.empty:
+        log = log[~log["ticker"].isin(excluir)].reset_index(drop=True)
+    precos = {t: resultados_ml[t]["df"]["Close"] for t in universo
               if t in resultados_ml and "df" in resultados_ml[t]}
     log = validar(log, precos)
+    ja_no_log = set(zip(log["ticker"], log["ref_date"].astype(str))) if not log.empty else set()
     novos, hoje = [], {}
-    for t in carteira:
+    for t in universo:
         res = resultados_ml.get(t) or {}
         if "df" not in res or "last_date" not in res:
             continue
         ref = str(pd.Timestamp(res["last_date"]).date())
-        ja = (not log.empty) and ((log["ticker"] == t) & (log["ref_date"].astype(str) == ref)).any()
-        p = prever_ativo(res["df"])
+        ja = (t, ref) in ja_no_log
+        try:
+            p = prever_ativo(res["df"])
+        except Exception as e:  # um ativo com dados ruins não derruba os outros
+            logger.debug("Volatilidade %s: %s", t, e)
+            continue
         if p is None:
             continue
         hoje[t] = p

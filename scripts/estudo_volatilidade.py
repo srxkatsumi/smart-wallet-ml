@@ -28,6 +28,9 @@ dias, intervalo = horizonte entre treino e teste):
 Aprovação (candidato ao desafiante ao vivo): p corrigido < 0,05 E duas metades.
 
 Uso: python scripts/estudo_volatilidade.py   (≈5-15 min)
+     python scripts/estudo_volatilidade.py --replicacao   (H2 e H3 do plano
+     pré-registrado: mesmo walk-forward nos ativos da watchlist que ficaram
+     fora deste estudo; só base, logística, EWMA e média histórica)
 Saídas (não vão para o git):
   output/estudo_volatilidade.json            resumo
   output/estudo_volatilidade_previsoes.csv   previsões linha a linha, para análise
@@ -286,5 +289,98 @@ def main():
     print(json.dumps(resultado, indent=2, ensure_ascii=False, default=str))
 
 
-if __name__ == "__main__":
+# ── replicação pré-registrada (H2 e H3 de evaluation/preregistro.py) ──────────────
+
+OUT_REP = Path("output/replicacao_volatilidade.json")
+OUT_REP_CSV = Path("output/replicacao_volatilidade_previsoes.csv")
+FORA_DO_ESTUDO_ORIGINAL = {"SGLN.L"}  # estava na carteira em 18/11
+
+
+def tickers_replicacao() -> list[str]:
+    """Watchlist pública sem os ativos do estudo de 18/11 (carteira) e sem os privados."""
+    from data.storage import load_privados, load_watchlist
+    excluir = set(portfolio_tickers(load_portfolio_config())) | FORA_DO_ESTUDO_ORIGINAL | set(load_privados())
+    return [t for t in load_watchlist() if t not in excluir]
+
+
+def linhas_replicacao(t: str, df: pd.DataFrame) -> list[dict]:
+    """Mesmo walk-forward do estudo, só base, logística, EWMA e média histórica."""
+    d = df.copy()
+    r = d["Close"].pct_change(fill_method=None)
+    d["ret"] = r
+    d["ATR14_pct"] = d["ATR14"] / d["Close"]
+    d["abs_ret_1d"] = d["ret_1d"].abs()
+    d["abs_ret_5d"] = d["ret_5d"].abs()
+    d["grande"] = (r.shift(-1).abs() > K * d["ATR14_pct"]).astype(float)
+    d.loc[r.shift(-1).isna(), "grande"] = np.nan
+    d["rv1"] = _rv_futura(r, 1)
+    d = d.dropna(subset=FEATS_VOL + ["ret"])
+    if len(d) <= INICIO:
+        return []
+    d["var_ewma"] = ewma_var(d["ret"].values)
+    d["var_const"] = (d["ret"] ** 2).expanding().mean()      # só até o próprio dia
+    out = []
+    for ini in range(INICIO, len(d), RETREINO):
+        teste = d.iloc[ini: ini + RETREINO]
+        tr = d.iloc[: ini - 1]
+        tr = tr[tr["grande"].notna()]
+        if teste.empty or len(tr) < 200 or tr["grande"].nunique() < 2:
+            continue
+        sc = RobustScaler().fit(tr[FEATS_VOL].values)
+        lg = LogisticRegression(max_iter=1000).fit(sc.transform(tr[FEATS_VOL].values), tr["grande"].astype(int))
+        p_logit = lg.predict_proba(sc.transform(teste[FEATS_VOL].values))[:, 1]
+        base = float(tr["grande"].mean())
+        for i, dt in enumerate(teste.index):
+            out.append({"ticker": t, "data": dt, "grande": teste["grande"].iloc[i], "p_base": base,
+                        "p_logit": float(p_logit[i]), "rv1": teste["rv1"].iloc[i],
+                        "var_ewma": teste["var_ewma"].iloc[i], "var_const": teste["var_const"].iloc[i]})
+    return out
+
+
+def replicacao():
+    from evaluation.preregistro import qlike, teste_unilateral
+    tickers = tickers_replicacao()
+    log.info("Replicação em %d ativos fora do estudo original", len(tickers))
+    raw = {}
+    for t in tickers:
+        try:
+            raw.update(_baixar([t]))
+        except Exception as e:
+            log.warning("%s: download falhou: %s", t, e)
+    raw = {t: d for t, d in raw.items() if len(d) > INICIO + 100}
+    c = _baixar(["^VIX", "SPY", "BTC-USD", "GLD"])
+    ctx = {"vix": c["^VIX"]["Close"], "spy": c["SPY"]["Close"], "btc": c["BTC-USD"]["Close"], "gold": c["GLD"]["Close"]}
+    feats = build_all_features(raw, ctx, 60)
+    linhas = []
+    for t, df in feats.items():
+        try:
+            linhas += linhas_replicacao(t, df)
+        except Exception as e:
+            log.warning("%s falhou: %s", t, e)
+    rb = pd.DataFrame(linhas)
+    rb.to_csv(OUT_REP_CSV, index=False)
+
+    g = rb[rb["grande"].notna()]
+    db = ((g["p_logit"] - g["grande"]) ** 2 - (g["p_base"] - g["grande"]) ** 2).groupby(g["data"]).mean()
+    v = rb[rb["rv1"].notna() & (rb["rv1"] > 0)]
+    real = v["rv1"] ** 2
+    dq = (qlike(real, v["var_ewma"]) - qlike(real, v["var_const"])).groupby(v["data"]).mean()
+    br_l, br_b = ((g["p_logit"] - g["grande"]) ** 2).mean(), ((g["p_base"] - g["grande"]) ** 2).mean()
+    resultado = {
+        "n_ativos": int(rb["ticker"].nunique()), "n_linhas": len(rb),
+        "periodo": [str(pd.Timestamp(rb["data"].min()).date()), str(pd.Timestamp(rb["data"].max()).date())],
+        "H2_qlike_ewma_vs_media": {**teste_unilateral(dq, sinal=-1),
+                                   "qlike_ewma": float(qlike(real, v["var_ewma"]).mean()),
+                                   "qlike_media": float(qlike(real, v["var_const"]).mean())},
+        "H3_brier_logit_vs_base": {**teste_unilateral(db, sinal=-1),
+                                   "brier_logit": float(br_l), "brier_base": float(br_b),
+                                   "bss": float(1 - br_l / br_b), "taxa_real": float(g["grande"].mean())},
+    }
+    OUT_REP.write_text(json.dumps(resultado, indent=2, ensure_ascii=False, default=str))
+    print(json.dumps(resultado, indent=2, ensure_ascii=False, default=str))
+
+
+if __name__ == "__main__" and "--replicacao" in sys.argv:
+    replicacao()
+elif __name__ == "__main__":
     main()

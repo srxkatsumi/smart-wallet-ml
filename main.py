@@ -232,7 +232,9 @@ def main():
     volat = None
     try:
         from research.volatilidade import run_volatilidade
-        volat = run_volatilidade(resultados_ml, carteira, str(hoje.date()))
+        # Universo público inteiro (plano pré-registrado, H4); privados nunca entram.
+        volat = run_volatilidade(resultados_ml, carteira + list(resultados_ml), str(hoje.date()),
+                                 excluir=set(load_privados()))
     except Exception as e:
         logger.warning("Desafiantes de volatilidade falharam (não bloqueia): %s", e)
         falhas.append(("Volatilidade", str(e)))

@@ -26,6 +26,8 @@ A resposta até agora é a parte mais útil do projeto: **a direção de curto p
 
 Um resultado negativo bem medido é um resultado. O projeto mantém as previsões de direção rodando (são baratas e mantêm a avaliação honesta), mostra-as calibradas ao que os dados sustentam e está mudando a ênfase para risco e volatilidade, onde há evidência.
 
+**Próximo veredito: [plano pré-registrado](evaluation/preregistro.py).** Registrado em 11/12/2026, antes dos dados: quatro hipóteses (direção ao vivo, volatilidade numa replicação com ativos novos, movimento grande ao vivo), Holm entre elas, 70 pregões, sem parada antecipada. Veredito ao vivo por volta de 20/03/2027.
+
 ---
 
 ## Como funciona
