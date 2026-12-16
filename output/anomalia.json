@@ -1,52 +1,54 @@
 {
-  "date": "2026-12-15",
-  "alerta": false,
+  "date": "2026-12-16",
+  "alerta": true,
   "market": {
-    "vix_hoje": 23.92,
+    "vix_hoje": 25.4,
     "vix_ontem": 24.61,
-    "regime_hoje": 1,
+    "regime_hoje": 2,
     "regime_ontem": 1,
-    "variacao_1d": -0.028,
-    "transicao": false,
+    "variacao_1d": 0.0321,
+    "transicao": true,
     "spike": false
   },
   "tickers": {
     "ICGA.DE": {
-      "retorno_1d": -0.001,
-      "atr_pct": 0.012,
-      "multiplo_atr": 0.08,
+      "retorno_1d": -0.0064,
+      "atr_pct": 0.0125,
+      "multiplo_atr": 0.52,
       "alerta": false
     },
     "PPFB.DE": {
-      "retorno_1d": 0.0089,
-      "atr_pct": 0.0198,
-      "multiplo_atr": 0.45,
+      "retorno_1d": 0.0077,
+      "atr_pct": 0.02,
+      "multiplo_atr": 0.39,
       "alerta": false
     },
     "EXUS.MI": {
-      "retorno_1d": -0.0085,
-      "atr_pct": 0.0112,
-      "multiplo_atr": 0.76,
+      "retorno_1d": -0.0113,
+      "atr_pct": 0.0116,
+      "multiplo_atr": 0.98,
       "alerta": false
     },
     "LYP6.DE": {
-      "retorno_1d": -0.0075,
-      "atr_pct": 0.0104,
-      "multiplo_atr": 0.73,
+      "retorno_1d": -0.0105,
+      "atr_pct": 0.0107,
+      "multiplo_atr": 0.98,
       "alerta": false
     },
     "IS3N.DE": {
-      "retorno_1d": -0.0171,
-      "atr_pct": 0.023,
-      "multiplo_atr": 0.74,
+      "retorno_1d": -0.0184,
+      "atr_pct": 0.0233,
+      "multiplo_atr": 0.79,
       "alerta": false
     },
     "EUNN.DE": {
-      "retorno_1d": -0.0108,
-      "atr_pct": 0.0147,
-      "multiplo_atr": 0.73,
+      "retorno_1d": -0.0122,
+      "atr_pct": 0.0149,
+      "multiplo_atr": 0.82,
       "alerta": false
     }
   },
-  "motivos": []
+  "motivos": [
+    "VIX transitou pra regime alto (24.61→25.4)"
+  ]
 }

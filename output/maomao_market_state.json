@@ -1,16 +1,16 @@
 {
-  "last_processed_date": "2026-12-14",
+  "last_processed_date": "2026-12-15",
   "learned": {
     "FEARFUL": {
       "RET_UP": -0.001143286684986706,
-      "RET_DOWN": 0.020535086483074495,
-      "VOL_SPIKE": 0.010946709444620995,
-      "VIX_SPIKE": 0.008139581536614513,
+      "RET_DOWN": 0.03682563255686615,
+      "VOL_SPIKE": 0.01824487408567966,
+      "VIX_SPIKE": 0.022545854447870932,
       "STREAK_UP": -0.007868718993272183,
-      "STREAK_DOWN": 0.03193883666523233,
-      "ANOMALY": 0.03057432268737145,
-      "DISAGREEMENT": 0.01809595346383964,
-      "CALM_STREAK": 0.030223327572571203
+      "STREAK_DOWN": 0.035196945879990664,
+      "ANOMALY": 0.04686486876116311,
+      "DISAGREEMENT": 0.028122929318629013,
+      "CALM_STREAK": 0.035110491394708704
     },
     "EUPHORIC": {
       "RET_UP": 0.0008816266576020695,
@@ -26,23 +26,22 @@
   },
   "pending": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "pool": "FEARFUL",
       "eligibility": {
         "RET_UP": 0.0,
-        "RET_DOWN": 1.0,
-        "VOL_SPIKE": 0.44800000000000006,
-        "VIX_SPIKE": 0.8843333333333333,
+        "RET_DOWN": 0.6216922402456859,
+        "VOL_SPIKE": 0.392,
+        "VIX_SPIKE": 0.107,
         "STREAK_UP": 0.0,
-        "STREAK_DOWN": 0.2,
+        "STREAK_DOWN": 0.4,
         "ANOMALY": 1.0,
-        "DISAGREEMENT": 0.6155088852988692,
-        "CALM_STREAK": 0.3
+        "DISAGREEMENT": 0.5507518796992481,
+        "CALM_STREAK": 0.2
       }
     }
   ],
   "recent_alertas": [
-    true,
     false,
     true,
     false,
@@ -56,18 +55,10 @@
     false,
     true,
     false,
-    false
+    false,
+    true
   ],
   "mood_history": [
-    {
-      "date": "2026-10-28",
-      "mood": {
-        "CALM": 0.28519991856540566,
-        "FEARFUL": 0.0,
-        "EUPHORIC": 0.34961054516462703,
-        "CONFUSED": 0.3064898014365669
-      }
-    },
     {
       "date": "2026-10-29",
       "mood": {
@@ -327,6 +318,15 @@
         "FEARFUL": 0.2958816041613005,
         "EUPHORIC": 0.0,
         "CONFUSED": 0.34668123406471846
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.664036770267849,
+        "EUPHORIC": 0.0,
+        "CONFUSED": 0.31251782196482775
       }
     }
   ]
