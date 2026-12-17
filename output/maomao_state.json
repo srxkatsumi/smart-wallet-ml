@@ -1,16 +1,16 @@
 {
-  "last_processed_date": "2026-12-14",
+  "last_processed_date": "2026-12-16",
   "learned": {
     "FEARFUL": {
       "RET_UP": 0.16140030472334255,
-      "RET_DOWN": -0.3920958980725351,
-      "VOL_SPIKE": -0.04381093188340828,
-      "VIX_SPIKE": 0.08224408859602304,
+      "RET_DOWN": -0.3825266705770281,
+      "VOL_SPIKE": -0.036321368499433175,
+      "VIX_SPIKE": 0.0970281746508489,
       "STREAK_UP": 0.08263873716469715,
-      "STREAK_DOWN": -0.1550659662664177,
-      "ANOMALY": 0.4383139419380858,
-      "DISAGREEMENT": 0.02506215432886601,
-      "CALM_STREAK": 0.0514398472681651
+      "STREAK_DOWN": -0.15172241118428595,
+      "ANOMALY": 0.45503171734874454,
+      "DISAGREEMENT": 0.03899363383774827,
+      "CALM_STREAK": 0.056455179891362714
     },
     "EUPHORIC": {
       "RET_UP": 0.02181505192011323,
@@ -24,25 +24,8 @@
       "CALM_STREAK": -0.050566831893919625
     }
   },
-  "pending": [
-    {
-      "date": "2026-12-10",
-      "pool": "FEARFUL",
-      "eligibility": {
-        "RET_UP": 0.0,
-        "RET_DOWN": 0.5723983760067719,
-        "VOL_SPIKE": 0.44800000000000006,
-        "VIX_SPIKE": 0.8843333333333333,
-        "STREAK_UP": 0.0,
-        "STREAK_DOWN": 0.2,
-        "ANOMALY": 1.0,
-        "DISAGREEMENT": 0.8333333333333334,
-        "CALM_STREAK": 0.3
-      }
-    }
-  ],
+  "pending": [],
   "recent_alertas": [
-    true,
     false,
     true,
     false,
@@ -55,19 +38,11 @@
     false,
     false,
     true,
+    false,
     false,
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-10-29",
-      "mood": {
-        "CALM": 0.2574106598194166,
-        "FEARFUL": 0.2682711820216014,
-        "EUPHORIC": 0.0,
-        "CONFUSED": 0.0
-      }
-    },
     {
       "date": "2026-10-30",
       "mood": {
@@ -327,6 +302,15 @@
         "FEARFUL": 0.2605204458355026,
         "EUPHORIC": 0.0,
         "CONFUSED": 0.0
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.3699225200599619,
+        "EUPHORIC": 0.0,
+        "CONFUSED": 0.3699225200599619
       }
     }
   ]

@@ -5,15 +5,6 @@ const MAOMAO_DATA = {
   "portfolio": {
     "mood_history": [
       {
-        "date": "2026-10-29",
-        "mood": {
-          "CALM": 0.2574106598194166,
-          "FEARFUL": 0.2682711820216014,
-          "EUPHORIC": 0.0,
-          "CONFUSED": 0.0
-        }
-      },
-      {
         "date": "2026-10-30",
         "mood": {
           "CALM": 0.0,
@@ -273,19 +264,28 @@ const MAOMAO_DATA = {
           "EUPHORIC": 0.0,
           "CONFUSED": 0.0
         }
+      },
+      {
+        "date": "2026-12-16",
+        "mood": {
+          "CALM": 0.0,
+          "FEARFUL": 0.3699225200599619,
+          "EUPHORIC": 0.0,
+          "CONFUSED": 0.3699225200599619
+        }
       }
     ],
     "learned": {
       "FEARFUL": {
         "RET_UP": 0.16140030472334255,
-        "RET_DOWN": -0.3920958980725351,
-        "VOL_SPIKE": -0.04381093188340828,
-        "VIX_SPIKE": 0.08224408859602304,
+        "RET_DOWN": -0.3825266705770281,
+        "VOL_SPIKE": -0.036321368499433175,
+        "VIX_SPIKE": 0.0970281746508489,
         "STREAK_UP": 0.08263873716469715,
-        "STREAK_DOWN": -0.1550659662664177,
-        "ANOMALY": 0.4383139419380858,
-        "DISAGREEMENT": 0.02506215432886601,
-        "CALM_STREAK": 0.0514398472681651
+        "STREAK_DOWN": -0.15172241118428595,
+        "ANOMALY": 0.45503171734874454,
+        "DISAGREEMENT": 0.03899363383774827,
+        "CALM_STREAK": 0.056455179891362714
       },
       "EUPHORIC": {
         "RET_UP": 0.02181505192011323,
@@ -302,15 +302,6 @@ const MAOMAO_DATA = {
   },
   "market": {
     "mood_history": [
-      {
-        "date": "2026-10-29",
-        "mood": {
-          "CALM": 0.3319338535036405,
-          "FEARFUL": 0.0,
-          "EUPHORIC": 0.46734396207132695,
-          "CONFUSED": 0.2698172069550311
-        }
-      },
       {
         "date": "2026-10-30",
         "mood": {
@@ -570,6 +561,15 @@ const MAOMAO_DATA = {
           "FEARFUL": 0.664036770267849,
           "EUPHORIC": 0.0,
           "CONFUSED": 0.31251782196482775
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "mood": {
+          "CALM": 0.0,
+          "FEARFUL": 0.06324878996353721,
+          "EUPHORIC": 0.0,
+          "CONFUSED": 0.3699225200599619
         }
       }
     ],

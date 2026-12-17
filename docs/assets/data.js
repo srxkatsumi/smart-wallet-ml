@@ -1,64 +1,64 @@
 // Gerado por docs/export_data.py a partir dos dados reais em output/.
 // Rodar de novo (python docs/export_data.py) sempre que quiser atualizar o site local.
 const SITE_DATA = {
-  "last_update": "2026-12-15",
+  "last_update": "2026-12-17",
   "accuracy": {
-    "n_total": 194978,
+    "n_total": 196756,
     "min_dias": 20,
     "estado": {
       "d1": {
         "ready": true,
         "sig": false,
-        "n": 14670,
-        "n_dias": 29
+        "n": 15289,
+        "n_dias": 30
       },
       "d2": {
         "ready": true,
         "sig": false,
-        "n": 14123,
-        "n_dias": 27
+        "n": 14675,
+        "n_dias": 29
       },
       "d3": {
         "ready": true,
         "sig": false,
-        "n": 13515,
+        "n": 14122,
         "n_dias": 27
       }
     },
-    "d1": 0.4996,
-    "d2": 0.4888,
-    "d3": 0.4923
+    "d1": 0.4979,
+    "d2": 0.4874,
+    "d3": 0.4887
   },
   "tendencia": {
     "estado": "ok",
-    "n": 144,
-    "acc_recente": 0.4444,
+    "n": 150,
+    "acc_recente": 0.4467,
     "delta_vs_periodo_anterior": null
   },
   "favoritos": {
     "EUNN.DE": {
-      "price": 69.7,
+      "price": 69.1,
       "currency": "EUR",
       "horizons": {
         "d1": {
           "direction": "up",
           "confidence": 0.4943,
-          "confidence_raw": 0.8289
+          "confidence_raw": 0.5135
         },
         "d2": {
           "direction": "up",
-          "confidence": 0.5444,
-          "confidence_raw": 0.8748
+          "confidence": 0.4779,
+          "confidence_raw": 0.5253
         },
         "d3": {
           "direction": "up",
           "confidence": 0.4916,
-          "confidence_raw": 0.5158
+          "confidence_raw": 0.5544
         }
       },
-      "acc_recent": 53.3,
+      "acc_recent": 46.7,
       "n_recent": 15,
-      "acertou_ontem": "up_correct",
+      "acertou_ontem": "wrong",
       "price_history": [
         {
           "date": "2026-07-25",
@@ -439,15 +439,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 69.7
+        },
+        {
+          "date": "2026-12-17",
+          "price": 69.1
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 73.01
-          },
           {
             "date": "2026-08-13",
             "value": 73.5
@@ -799,13 +799,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 70.46
+          },
+          {
+            "date": "2026-12-15",
+            "value": 69.46
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 70.0495
-          },
           {
             "date": "2026-08-13",
             "value": 70.2325
@@ -1157,13 +1157,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 70.371
+          },
+          {
+            "date": "2026-12-15",
+            "value": 70.3655
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 70.0738
-          },
           {
             "date": "2026-08-13",
             "value": 70.165
@@ -1515,13 +1515,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 71.8096
+          },
+          {
+            "date": "2026-12-15",
+            "value": 71.6794
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 72.8781
-          },
           {
             "date": "2026-08-13",
             "value": 73.4508
@@ -1873,13 +1873,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 73.6989
+          },
+          {
+            "date": "2026-12-15",
+            "value": 73.6993
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 67.2209
-          },
           {
             "date": "2026-08-13",
             "value": 67.0142
@@ -2231,13 +2231,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 67.0431
+          },
+          {
+            "date": "2026-12-15",
+            "value": 67.0317
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 76.38
-          },
           {
             "date": "2026-08-13",
             "value": 75.9477
@@ -2589,13 +2589,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 61.2326
+          },
+          {
+            "date": "2026-12-15",
+            "value": 58.5551
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": 0.6363
-          },
           {
             "date": "2026-08-13",
             "value": 0.7797
@@ -2950,14 +2950,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.0785
+            "value": -0.1888
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.1888
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": 0.2774
-          },
           {
             "date": "2026-08-13",
             "value": 0.3779
@@ -2968,7 +2968,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-08-17",
-            "value": 0.5552
+            "value": 0.5553
           },
           {
             "date": "2026-08-18",
@@ -3032,7 +3032,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-09-08",
-            "value": 0.3514
+            "value": 0.3515
           },
           {
             "date": "2026-09-09",
@@ -3176,7 +3176,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-10-28",
-            "value": 0.1016
+            "value": 0.1017
           },
           {
             "date": "2026-10-29",
@@ -3312,14 +3312,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.1117
+            "value": -0.1337
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.1447
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": 0.3588
-          },
           {
             "date": "2026-08-13",
             "value": 0.4019
@@ -3674,7 +3674,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.0331
+            "value": -0.0551
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.044
           }
         ]
       },
@@ -3758,30 +3762,34 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 53.3
+        },
+        {
+          "date": "2026-12-16",
+          "value": 46.7
         }
       ]
     },
     "EXUS.MI": {
-      "price": 39.5,
+      "price": 39.005,
       "currency": "EUR",
       "horizons": {
         "d1": {
           "direction": "up",
           "confidence": 0.4943,
-          "confidence_raw": 0.743
+          "confidence_raw": 0.7615
         },
         "d2": {
           "direction": "up",
-          "confidence": 0.5112,
-          "confidence_raw": 0.7924
+          "confidence": 0.5149,
+          "confidence_raw": 0.818
         },
         "d3": {
           "direction": "up",
-          "confidence": 0.4927,
-          "confidence_raw": 0.7984
+          "confidence": 0.499,
+          "confidence_raw": 0.826
         }
       },
-      "acc_recent": 20.0,
+      "acc_recent": 13.3,
       "n_recent": 15,
       "acertou_ontem": "wrong",
       "price_history": [
@@ -4236,15 +4244,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 39.5
+        },
+        {
+          "date": "2026-12-17",
+          "price": 39.005
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 40.89
-          },
           {
             "date": "2026-08-13",
             "value": 40.96
@@ -4596,13 +4604,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 39.84
+          },
+          {
+            "date": "2026-12-15",
+            "value": 39.3
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 39.9862
-          },
           {
             "date": "2026-08-13",
             "value": 40.0525
@@ -4954,13 +4962,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 39.9792
+          },
+          {
+            "date": "2026-12-15",
+            "value": 39.939
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 39.5062
-          },
           {
             "date": "2026-08-13",
             "value": 39.5533
@@ -5312,13 +5320,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 40.2578
+          },
+          {
+            "date": "2026-12-15",
+            "value": 40.2363
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 41.0448
-          },
           {
             "date": "2026-08-13",
             "value": 41.182
@@ -5670,13 +5678,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 41.452
+          },
+          {
+            "date": "2026-12-15",
+            "value": 41.441
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 38.9277
-          },
           {
             "date": "2026-08-13",
             "value": 38.923
@@ -6028,13 +6036,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 38.5065
+          },
+          {
+            "date": "2026-12-15",
+            "value": 38.437
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 86.1502
-          },
           {
             "date": "2026-08-13",
             "value": 84.1397
@@ -6386,13 +6394,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 59.1908
+          },
+          {
+            "date": "2026-12-15",
+            "value": 57.2707
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": 0.3845
-          },
           {
             "date": "2026-08-13",
             "value": 0.4017
@@ -6747,14 +6755,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.0216
+            "value": -0.0555
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.0555
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": 0.2961
-          },
           {
             "date": "2026-08-13",
             "value": 0.3172
@@ -7109,14 +7117,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.0329
+            "value": 0.0175
+          },
+          {
+            "date": "2026-12-16",
+            "value": 0.0029
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": 0.0883
-          },
           {
             "date": "2026-08-13",
             "value": 0.0844
@@ -7471,7 +7479,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.0113
+            "value": -0.073
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.0584
           }
         ]
       },
@@ -7555,32 +7567,36 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 20.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 13.3
         }
       ]
     },
     "ICGA.DE": {
-      "price": 4.493,
+      "price": 4.4635,
       "currency": "EUR",
       "horizons": {
         "d1": {
           "direction": "down",
           "confidence": 0.4943,
-          "confidence_raw": 0.6011
+          "confidence_raw": 0.6432
         },
         "d2": {
           "direction": "down",
           "confidence": 0.4779,
-          "confidence_raw": 0.6326
+          "confidence_raw": 0.6357
         },
         "d3": {
           "direction": "down",
           "confidence": 0.4916,
-          "confidence_raw": 0.5822
+          "confidence_raw": 0.6199
         }
       },
-      "acc_recent": 40.0,
+      "acc_recent": 46.7,
       "n_recent": 15,
-      "acertou_ontem": "wrong",
+      "acertou_ontem": "down_correct",
       "price_history": [
         {
           "date": "2026-05-21",
@@ -8065,15 +8081,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 4.493
+        },
+        {
+          "date": "2026-12-17",
+          "price": 4.4635
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 4.893
-          },
           {
             "date": "2026-08-13",
             "value": 4.8485
@@ -8425,13 +8441,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 4.4975
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.4635
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 4.9237
-          },
           {
             "date": "2026-08-13",
             "value": 4.9221
@@ -8783,13 +8799,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 4.445
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.4421
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 4.8157
-          },
           {
             "date": "2026-08-13",
             "value": 4.8145
@@ -9141,13 +9157,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 4.5736
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.5676
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 5.0762
-          },
           {
             "date": "2026-08-13",
             "value": 5.0771
@@ -9499,13 +9515,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 4.6026
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.5957
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 4.7712
-          },
           {
             "date": "2026-08-13",
             "value": 4.7671
@@ -9857,13 +9873,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 4.2875
+          },
+          {
+            "date": "2026-12-15",
+            "value": 4.2885
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 57.1996
-          },
           {
             "date": "2026-08-13",
             "value": 51.8964
@@ -10215,13 +10231,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 62.0857
+          },
+          {
+            "date": "2026-12-15",
+            "value": 70.0091
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": 0.0474
-          },
           {
             "date": "2026-08-13",
             "value": 0.0355
@@ -10576,14 +10592,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.0248
+            "value": -0.0239
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.0239
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": 0.0509
-          },
           {
             "date": "2026-08-13",
             "value": 0.0478
@@ -10938,14 +10954,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.0373
+            "value": -0.0371
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.0345
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": -0.0035
-          },
           {
             "date": "2026-08-13",
             "value": -0.0123
@@ -11300,7 +11316,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.0125
+            "value": 0.0132
+          },
+          {
+            "date": "2026-12-16",
+            "value": 0.0106
           }
         ]
       },
@@ -11384,30 +11404,34 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 40.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 46.7
         }
       ]
     },
     "IS3N.DE": {
-      "price": 43.0,
+      "price": 43.104,
       "currency": "EUR",
       "horizons": {
         "d1": {
-          "direction": "down",
+          "direction": "up",
           "confidence": 0.4943,
-          "confidence_raw": 0.6224
+          "confidence_raw": 0.7399
         },
         "d2": {
           "direction": "up",
           "confidence": 0.501,
-          "confidence_raw": 0.7217
+          "confidence_raw": 0.7701
         },
         "d3": {
-          "direction": "up",
+          "direction": "down",
           "confidence": 0.4916,
-          "confidence_raw": 0.7234
+          "confidence_raw": 0.5691
         }
       },
-      "acc_recent": 46.7,
+      "acc_recent": 40.0,
       "n_recent": 15,
       "acertou_ontem": "wrong",
       "price_history": [
@@ -11790,15 +11814,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 43.0
+        },
+        {
+          "date": "2026-12-17",
+          "price": 43.104
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 47.19
-          },
           {
             "date": "2026-08-13",
             "value": 47.498
@@ -12150,13 +12174,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 43.747
+          },
+          {
+            "date": "2026-12-15",
+            "value": 42.876
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 45.9882
-          },
           {
             "date": "2026-08-13",
             "value": 46.0516
@@ -12508,13 +12532,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 43.6754
+          },
+          {
+            "date": "2026-12-15",
+            "value": 43.6589
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 47.1535
-          },
           {
             "date": "2026-08-13",
             "value": 47.1384
@@ -12866,13 +12890,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 45.1961
+          },
+          {
+            "date": "2026-12-15",
+            "value": 45.0558
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 47.6495
-          },
           {
             "date": "2026-08-13",
             "value": 47.8434
@@ -13224,13 +13248,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 46.4544
+          },
+          {
+            "date": "2026-12-15",
+            "value": 46.4535
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 44.3269
-          },
           {
             "date": "2026-08-13",
             "value": 44.2598
@@ -13582,13 +13606,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 40.8965
+          },
+          {
+            "date": "2026-12-15",
+            "value": 40.8644
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 58.5248
-          },
           {
             "date": "2026-08-13",
             "value": 62.9404
@@ -13940,13 +13964,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 57.5502
+          },
+          {
+            "date": "2026-12-15",
+            "value": 60.35
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": -0.0778
-          },
           {
             "date": "2026-08-13",
             "value": 0.0168
@@ -14049,7 +14073,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-09-17",
-            "value": 0.1424
+            "value": 0.1425
           },
           {
             "date": "2026-09-18",
@@ -14301,14 +14325,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.2054
+            "value": -0.2877
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.2877
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": -0.3049
-          },
           {
             "date": "2026-08-13",
             "value": -0.2405
@@ -14439,7 +14463,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-09-28",
-            "value": 0.3196
+            "value": 0.3197
           },
           {
             "date": "2026-09-29",
@@ -14463,7 +14487,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-10-06",
-            "value": 0.3895
+            "value": 0.3896
           },
           {
             "date": "2026-10-07",
@@ -14663,14 +14687,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.2721
+            "value": -0.2886
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.2884
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": 0.227
-          },
           {
             "date": "2026-08-13",
             "value": 0.2574
@@ -15025,7 +15049,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.0667
+            "value": 0.0009
+          },
+          {
+            "date": "2026-12-16",
+            "value": 0.0007
           }
         ]
       },
@@ -15109,32 +15137,36 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 46.7
+        },
+        {
+          "date": "2026-12-16",
+          "value": 40.0
         }
       ]
     },
     "LYP6.DE": {
-      "price": 315.5,
+      "price": 311.25,
       "currency": "EUR",
       "horizons": {
         "d1": {
           "direction": "down",
           "confidence": 0.4943,
-          "confidence_raw": 0.6268
+          "confidence_raw": 0.6127
         },
         "d2": {
-          "direction": "down",
+          "direction": "up",
           "confidence": 0.4779,
-          "confidence_raw": 0.5689
+          "confidence_raw": 0.5232
         },
         "d3": {
           "direction": "up",
-          "confidence": 0.4916,
-          "confidence_raw": 0.5018
+          "confidence": 0.5138,
+          "confidence_raw": 0.8825
         }
       },
-      "acc_recent": 33.3,
+      "acc_recent": 40.0,
       "n_recent": 15,
-      "acertou_ontem": "wrong",
+      "acertou_ontem": "down_correct",
       "price_history": [
         {
           "date": "2026-07-25",
@@ -15515,15 +15547,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 315.5
+        },
+        {
+          "date": "2026-12-17",
+          "price": 311.25
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 324.85
-          },
           {
             "date": "2026-08-13",
             "value": 325.0
@@ -15875,13 +15907,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 317.9
+          },
+          {
+            "date": "2026-12-15",
+            "value": 314.05
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 319.92
-          },
           {
             "date": "2026-08-13",
             "value": 320.33
@@ -16233,13 +16265,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 319.02
+          },
+          {
+            "date": "2026-12-15",
+            "value": 318.6525
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 315.556
-          },
           {
             "date": "2026-08-13",
             "value": 315.919
@@ -16591,13 +16623,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 318.835
+          },
+          {
+            "date": "2026-12-15",
+            "value": 318.834
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 327.5773
-          },
           {
             "date": "2026-08-13",
             "value": 328.1601
@@ -16949,13 +16981,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 328.8638
+          },
+          {
+            "date": "2026-12-15",
+            "value": 328.6695
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 312.2627
-          },
           {
             "date": "2026-08-13",
             "value": 312.4999
@@ -17307,13 +17339,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 309.1762
+          },
+          {
+            "date": "2026-12-15",
+            "value": 308.6355
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 85.6166
-          },
           {
             "date": "2026-08-13",
             "value": 82.5001
@@ -17665,13 +17697,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 58.2758
+          },
+          {
+            "date": "2026-12-15",
+            "value": 57.6792
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": 2.921
-          },
           {
             "date": "2026-08-13",
             "value": 2.8918
@@ -18026,14 +18058,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.4789
+            "value": -0.092
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.092
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": 2.515
-          },
           {
             "date": "2026-08-13",
             "value": 2.5903
@@ -18056,7 +18088,7 @@ const SITE_DATA = {
           },
           {
             "date": "2026-08-20",
-            "value": 2.2258
+            "value": 2.2259
           },
           {
             "date": "2026-08-21",
@@ -18388,14 +18420,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.6746
+            "value": 0.5604
+          },
+          {
+            "date": "2026-12-16",
+            "value": 0.4299
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": 0.406
-          },
           {
             "date": "2026-08-13",
             "value": 0.3015
@@ -18750,7 +18782,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.1957
+            "value": -0.6524
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.5219
           }
         ]
       },
@@ -18834,32 +18870,36 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 33.3
+        },
+        {
+          "date": "2026-12-16",
+          "value": 40.0
         }
       ]
     },
     "PPFB.DE": {
-      "price": 66.74,
+      "price": 65.72,
       "currency": "EUR",
       "horizons": {
         "d1": {
           "direction": "down",
           "confidence": 0.4943,
-          "confidence_raw": 0.5624
+          "confidence_raw": 0.5851
         },
         "d2": {
-          "direction": "down",
-          "confidence": 0.4779,
-          "confidence_raw": 0.5858
+          "direction": "up",
+          "confidence": 0.501,
+          "confidence_raw": 0.7475
         },
         "d3": {
-          "direction": "down",
+          "direction": "up",
           "confidence": 0.4916,
-          "confidence_raw": 0.6078
+          "confidence_raw": 0.5449
         }
       },
       "acc_recent": 60.0,
       "n_recent": 15,
-      "acertou_ontem": "wrong",
+      "acertou_ontem": "down_correct",
       "price_history": [
         {
           "date": "2026-07-25",
@@ -19240,15 +19280,15 @@ const SITE_DATA = {
         {
           "date": "2026-12-15",
           "price": 66.74
+        },
+        {
+          "date": "2026-12-17",
+          "price": 65.72
         }
       ],
       "chart": {
         "currency": "EUR",
         "price": [
-          {
-            "date": "2026-08-12",
-            "value": 74.28
-          },
           {
             "date": "2026-08-13",
             "value": 73.38
@@ -19600,13 +19640,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 66.15
+          },
+          {
+            "date": "2026-12-15",
+            "value": 66.655
           }
         ],
         "sma20": [
-          {
-            "date": "2026-08-12",
-            "value": 70.0188
-          },
           {
             "date": "2026-08-13",
             "value": 70.2853
@@ -19958,13 +19998,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 65.4725
+          },
+          {
+            "date": "2026-12-15",
+            "value": 65.3992
           }
         ],
         "sma50": [
-          {
-            "date": "2026-08-12",
-            "value": 70.233
-          },
           {
             "date": "2026-08-13",
             "value": 70.2071
@@ -20316,13 +20356,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 68.4364
+          },
+          {
+            "date": "2026-12-15",
+            "value": 68.3352
           }
         ],
         "bb_upper": [
-          {
-            "date": "2026-08-12",
-            "value": 74.1813
-          },
           {
             "date": "2026-08-13",
             "value": 74.5969
@@ -20674,13 +20714,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 69.3035
+          },
+          {
+            "date": "2026-12-15",
+            "value": 69.0698
           }
         ],
         "bb_lower": [
-          {
-            "date": "2026-08-12",
-            "value": 65.8562
-          },
           {
             "date": "2026-08-13",
             "value": 65.9736
@@ -21032,13 +21072,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 61.6415
+          },
+          {
+            "date": "2026-12-15",
+            "value": 61.7287
           }
         ],
         "rsi14": [
-          {
-            "date": "2026-08-12",
-            "value": 77.7067
-          },
           {
             "date": "2026-08-13",
             "value": 69.9044
@@ -21390,13 +21430,13 @@ const SITE_DATA = {
           {
             "date": "2026-12-14",
             "value": 64.2198
+          },
+          {
+            "date": "2026-12-15",
+            "value": 79.2353
           }
         ],
         "macd": [
-          {
-            "date": "2026-08-12",
-            "value": 0.8494
-          },
           {
             "date": "2026-08-13",
             "value": 0.9347
@@ -21751,14 +21791,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.3676
+            "value": -0.3204
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.3204
           }
         ],
         "macd_sig": [
-          {
-            "date": "2026-08-12",
-            "value": 0.1588
-          },
           {
             "date": "2026-08-13",
             "value": 0.314
@@ -22113,14 +22153,14 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": -0.6784
+            "value": -0.6689
+          },
+          {
+            "date": "2026-12-16",
+            "value": -0.5992
           }
         ],
         "macd_hist": [
-          {
-            "date": "2026-08-12",
-            "value": 0.6906
-          },
           {
             "date": "2026-08-13",
             "value": 0.6207
@@ -22475,7 +22515,11 @@ const SITE_DATA = {
           },
           {
             "date": "2026-12-15",
-            "value": 0.3108
+            "value": 0.3485
+          },
+          {
+            "date": "2026-12-16",
+            "value": 0.2788
           }
         ]
       },
@@ -22559,6 +22603,10 @@ const SITE_DATA = {
         {
           "date": "2026-12-14",
           "value": 60.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 60.0
         }
       ]
     }
@@ -22584,32 +22632,32 @@ const SITE_DATA = {
       [
         0.37,
         1.0,
-        0.55,
-        0.5,
+        0.56,
+        0.51,
         0.45,
         0.46
       ],
       [
         0.35,
-        0.55,
+        0.56,
         1.0,
-        0.94,
-        0.73,
+        0.95,
+        0.72,
         0.84
       ],
       [
         0.45,
-        0.5,
-        0.94,
+        0.51,
+        0.95,
         1.0,
-        0.57,
+        0.56,
         0.65
       ],
       [
         0.39,
         0.45,
-        0.73,
-        0.57,
+        0.72,
+        0.56,
         1.0,
         0.8
       ],
@@ -22623,170 +22671,170 @@ const SITE_DATA = {
       ]
     ],
     "n_dias": {
-      "ICGA.DE": 126,
-      "PPFB.DE": 95,
-      "EXUS.MI": 113,
-      "LYP6.DE": 95,
-      "IS3N.DE": 95,
-      "EUNN.DE": 95
+      "ICGA.DE": 127,
+      "PPFB.DE": 96,
+      "EXUS.MI": 114,
+      "LYP6.DE": 96,
+      "IS3N.DE": 96,
+      "EUNN.DE": 96
     }
   },
   "familias": [
     {
       "family": "neural_recorrente",
-      "accuracy": 0.553,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.544,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": 0.053,
-      "p": 0.1575,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.044,
+      "p": 0.1967,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Recurrent neural"
     },
     {
       "family": "eficiente",
-      "accuracy": 0.526,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.519,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": 0.026,
-      "p": 0.2996,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.019,
+      "p": 0.3519,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Efficient (TCN/DLinear/PatchTST)"
     },
     {
       "family": "drift",
-      "accuracy": 0.526,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.519,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": 0.026,
-      "p": 0.3069,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.019,
+      "p": 0.3537,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Drift detection (ADWIN/PH)"
     },
     {
       "family": "classico_avancado",
-      "accuracy": 0.513,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.5,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": 0.013,
-      "p": 0.3768,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.0,
+      "p": 0.4786,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Classical advanced"
     },
     {
       "family": "neural_atencao",
-      "accuracy": 0.507,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.5,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": 0.007,
-      "p": 0.4536,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.0,
+      "p": 0.5183,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Attention-based neural"
     },
     {
-      "family": "contrarian",
-      "accuracy": 0.507,
-      "n": 152,
-      "n_dias": 24,
-      "desde": "2026-11-05",
-      "vs_acaso": 0.007,
-      "p": 0.4697,
-      "p_adj": 0.9249,
-      "sig": false,
-      "label": "Contrarian (CB+EWI+PEL)"
-    },
-    {
       "family": "bayesiano",
-      "accuracy": 0.493,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.5,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": -0.007,
-      "p": 0.5293,
-      "p_adj": 0.9249,
+      "vs_acaso": 0.0,
+      "p": 0.4615,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Bayesian (GP+BNN)"
     },
     {
       "family": "estado_oculto",
       "accuracy": 0.487,
-      "n": 152,
-      "n_dias": 24,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
       "vs_acaso": -0.013,
-      "p": 0.6267,
-      "p_adj": 0.9249,
+      "p": 0.6268,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Hidden state (HMM)"
     },
     {
-      "family": "conformal",
-      "accuracy": 0.461,
-      "n": 152,
-      "n_dias": 24,
+      "family": "contrarian",
+      "accuracy": 0.487,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": -0.039,
-      "p": 0.7953,
-      "p_adj": 0.9249,
+      "vs_acaso": -0.013,
+      "p": 0.6178,
+      "p_adj": 0.9493,
       "sig": false,
-      "label": "Conformal (calibration)"
+      "label": "Contrarian (CB+EWI+PEL)"
     },
     {
       "family": "reinforcement",
-      "accuracy": 0.454,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.449,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": -0.046,
-      "p": 0.8532,
-      "p_adj": 0.9249,
+      "vs_acaso": -0.051,
+      "p": 0.886,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Reinforcement (DQN+PPO)"
     },
     {
-      "family": "generativo",
-      "accuracy": 0.441,
-      "n": 152,
-      "n_dias": 24,
+      "family": "conformal",
+      "accuracy": 0.449,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": -0.059,
-      "p": 0.9249,
-      "p_adj": 0.9249,
+      "vs_acaso": -0.051,
+      "p": 0.8598,
+      "p_adj": 0.9493,
+      "sig": false,
+      "label": "Conformal (calibration)"
+    },
+    {
+      "family": "generativo",
+      "accuracy": 0.437,
+      "n": 158,
+      "n_dias": 25,
+      "desde": "2026-11-05",
+      "vs_acaso": -0.063,
+      "p": 0.9432,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Generative (VAE+GAN)"
     },
     {
-      "family": "foundation",
-      "accuracy": 0.441,
-      "n": 152,
-      "n_dias": 24,
-      "desde": "2026-11-05",
-      "vs_acaso": -0.059,
-      "p": 0.9166,
-      "p_adj": 0.9249,
-      "sig": false,
-      "label": "Foundation (Chronos/TimesFM/Moirai)"
-    },
-    {
       "family": "series_temporais",
-      "accuracy": 0.434,
-      "n": 152,
-      "n_dias": 24,
+      "accuracy": 0.43,
+      "n": 158,
+      "n_dias": 25,
       "desde": "2026-11-05",
-      "vs_acaso": -0.066,
-      "p": 0.8644,
-      "p_adj": 0.9249,
+      "vs_acaso": -0.07,
+      "p": 0.8876,
+      "p_adj": 0.9493,
       "sig": false,
       "label": "Time series"
+    },
+    {
+      "family": "foundation",
+      "accuracy": 0.43,
+      "n": 158,
+      "n_dias": 25,
+      "desde": "2026-11-05",
+      "vs_acaso": -0.07,
+      "p": 0.9493,
+      "p_adj": 0.9493,
+      "sig": false,
+      "label": "Foundation (Chronos/TimesFM/Moirai)"
     }
   ],
   "consenso": {
@@ -22795,91 +22843,91 @@ const SITE_DATA = {
         "ticker": "LYP6.DE",
         "direction": "UP",
         "strength": "strong",
-        "up_count": 13,
+        "up_count": 10,
         "total": 13,
-        "pct_up": 1.0
-      },
-      {
-        "ticker": "EXUS.MI",
-        "direction": "UP",
-        "strength": "strong",
-        "up_count": 11,
-        "total": 13,
-        "pct_up": 0.8477
-      },
-      {
-        "ticker": "EUNN.DE",
-        "direction": "UP",
-        "strength": "strong",
-        "up_count": 11,
-        "total": 13,
-        "pct_up": 0.8477
+        "pct_up": 0.7792
       },
       {
         "ticker": "IS3N.DE",
         "direction": "UP",
         "strength": "weak",
-        "up_count": 8,
+        "up_count": 7,
         "total": 13,
-        "pct_up": 0.6305
+        "pct_up": 0.5616
+      },
+      {
+        "ticker": "EXUS.MI",
+        "direction": "UP",
+        "strength": "weak",
+        "up_count": 7,
+        "total": 13,
+        "pct_up": 0.5339
       },
       {
         "ticker": "PPFB.DE",
         "direction": "DOWN",
-        "strength": "strong",
-        "up_count": 2,
+        "strength": "weak",
+        "up_count": 6,
         "total": 13,
-        "pct_up": 0.1548
+        "pct_up": 0.4703
+      },
+      {
+        "ticker": "EUNN.DE",
+        "direction": "DOWN",
+        "strength": "weak",
+        "up_count": 4,
+        "total": 13,
+        "pct_up": 0.2823
       },
       {
         "ticker": "ICGA.DE",
         "direction": "DOWN",
         "strength": "strong",
-        "up_count": 1,
+        "up_count": 2,
         "total": 13,
-        "pct_up": 0.077
+        "pct_up": 0.1467
       }
     ],
-    "semana": "2026-12-15"
+    "semana": "2026-12-17"
   },
   "experimentos": {
     "d1": {
       "ready": true,
-      "n": 14669,
-      "mae_champion": 0.027368,
-      "mae_challenger": 0.020919,
-      "dm_statistic": -2.9169,
+      "n": 15288,
+      "mae_champion": 0.027061,
+      "mae_challenger": 0.020764,
+      "dm_statistic": -2.908,
       "dm_p": 0.0069,
       "sig": true,
       "challenger_wins": true,
-      "dir_acc_champion": 0.4917,
-      "dir_acc_challenger": 0.4687,
+      "dir_acc_champion": 0.4899,
+      "dir_acc_challenger": 0.4695,
       "guardrail_mae_ok": true
     },
     "d2": {
       "ready": true,
-      "n": 14122,
-      "mae_champion": 0.036314,
-      "mae_challenger": 0.028965,
-      "dm_statistic": -1.7131,
-      "dm_p": 0.0986,
+      "n": 14674,
+      "mae_champion": 0.035997,
+      "mae_challenger": 0.028853,
+      "dm_statistic": -1.6995,
+      "dm_p": 0.1003,
       "sig": false,
       "challenger_wins": false,
-      "dir_acc_champion": 0.4848,
-      "dir_acc_challenger": 0.4809,
+      "dir_acc_champion": 0.4832,
+      "dir_acc_challenger": 0.4785,
       "guardrail_mae_ok": true
     },
     "d3": {
       "ready": true,
-      "n": 13514,
-      "mae_champion": 0.045587,
-      "mae_challenger": 0.037364,
-      "dm_statistic": -1.1768,
-      "dm_p": 0.2499,
+      "n": 14121,
+      "mae_champion": 0.045255,
+      "mae_challenger": 0.037278,
+      "dm_statistic": -1.177,
+      "dm_p": 0.2498,
       "sig": false,
       "challenger_wins": false,
-      "dir_acc_champion": 0.4894,
-      "dir_acc_challenger": 0.4717,
+      "dir_acc_champion": 0.4858,
+      "dir_acc_challenger": 0.4671,
       "guardrail_mae_ok": true
     }
   },
@@ -22887,373 +22935,369 @@ const SITE_DATA = {
     "ICGA.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.009679,
-        "mae_model": 0.009391,
-        "mse_naive": 0.000177,
-        "mse_model": 0.000168,
-        "r2": 0.0496
+        "mae_naive": 0.009506,
+        "mae_model": 0.009207,
+        "mse_naive": 0.000175,
+        "mse_model": 0.000165,
+        "r2": 0.0549
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.013902,
-        "mae_model": 0.013206,
-        "mse_naive": 0.000357,
-        "mse_model": 0.000328,
-        "r2": 0.0834
+        "mae_naive": 0.014041,
+        "mae_model": 0.013288,
+        "mse_naive": 0.000359,
+        "mse_model": 0.000329,
+        "r2": 0.0848
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.017677,
-        "mae_model": 0.017961,
-        "mse_naive": 0.000514,
-        "mse_model": 0.000529,
-        "r2": -0.0289
+        "mae_naive": 0.017763,
+        "mae_model": 0.017913,
+        "mse_naive": 0.000517,
+        "mse_model": 0.000528,
+        "r2": -0.0217
       }
     },
     "PPFB.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.012148,
-        "mae_model": 0.012357,
-        "mse_naive": 0.00027,
-        "mse_model": 0.000296,
-        "r2": -0.0948
+        "mae_naive": 0.012268,
+        "mae_model": 0.01248,
+        "mse_naive": 0.000273,
+        "mse_model": 0.000299,
+        "r2": -0.0954
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.015324,
-        "mae_model": 0.016001,
+        "mae_naive": 0.015282,
+        "mae_model": 0.015902,
         "mse_naive": 0.000456,
-        "mse_model": 0.000466,
-        "r2": -0.0208
+        "mse_model": 0.000464,
+        "r2": -0.0191
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.019941,
-        "mae_model": 0.020226,
-        "mse_naive": 0.000642,
-        "mse_model": 0.000678,
-        "r2": -0.0567
+        "mae_naive": 0.020027,
+        "mae_model": 0.020147,
+        "mse_naive": 0.000644,
+        "mse_model": 0.000677,
+        "r2": -0.0512
       }
     },
     "EXUS.MI": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007222,
-        "mae_model": 0.007394,
-        "mse_naive": 7.8e-05,
-        "mse_model": 8.3e-05,
-        "r2": -0.0621
+        "mae_naive": 0.007308,
+        "mae_model": 0.007494,
+        "mse_naive": 8e-05,
+        "mse_model": 8.5e-05,
+        "r2": -0.0643
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.009214,
-        "mae_model": 0.00967,
-        "mse_naive": 0.000146,
-        "mse_model": 0.000168,
-        "r2": -0.1564
+        "mae_naive": 0.009578,
+        "mae_model": 0.010025,
+        "mse_naive": 0.000154,
+        "mse_model": 0.000178,
+        "r2": -0.154
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.010953,
-        "mae_model": 0.011482,
-        "mse_naive": 0.000214,
-        "mse_model": 0.000233,
-        "r2": -0.0859
+        "mae_naive": 0.011232,
+        "mae_model": 0.011854,
+        "mse_naive": 0.000224,
+        "mse_model": 0.000246,
+        "r2": -0.0983
       }
     },
     "LYP6.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.006941,
-        "mae_model": 0.007019,
-        "mse_naive": 7.6e-05,
-        "mse_model": 7.8e-05,
-        "r2": -0.0329
+        "mae_naive": 0.007058,
+        "mae_model": 0.007138,
+        "mse_naive": 7.8e-05,
+        "mse_model": 8e-05,
+        "r2": -0.0311
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.009434,
-        "mae_model": 0.009301,
-        "mse_naive": 0.000142,
-        "mse_model": 0.000142,
-        "r2": -0.0052
+        "mae_naive": 0.009764,
+        "mae_model": 0.009614,
+        "mse_naive": 0.000149,
+        "mse_model": 0.000149,
+        "r2": -0.0003
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.010875,
-        "mae_model": 0.011306,
-        "mse_naive": 0.000194,
-        "mse_model": 0.000204,
-        "r2": -0.0513
+        "mae_naive": 0.011147,
+        "mae_model": 0.011617,
+        "mse_naive": 0.000202,
+        "mse_model": 0.000216,
+        "r2": -0.0654
       }
     },
     "IS3N.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.015253,
-        "mae_model": 0.016407,
-        "mse_naive": 0.000399,
-        "mse_model": 0.000503,
-        "r2": -0.2588
+        "mae_naive": 0.015271,
+        "mae_model": 0.01649,
+        "mse_naive": 0.0004,
+        "mse_model": 0.000505,
+        "r2": -0.2609
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.019325,
-        "mae_model": 0.022276,
-        "mse_naive": 0.000658,
-        "mse_model": 0.000855,
-        "r2": -0.2995
+        "mae_naive": 0.019575,
+        "mae_model": 0.022493,
+        "mse_naive": 0.000663,
+        "mse_model": 0.000859,
+        "r2": -0.2966
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.024318,
-        "mae_model": 0.027466,
-        "mse_naive": 0.000925,
-        "mse_model": 0.001191,
-        "r2": -0.2868
+        "mae_naive": 0.024252,
+        "mae_model": 0.027435,
+        "mse_naive": 0.000923,
+        "mse_model": 0.00119,
+        "r2": -0.2895
       }
     },
     "EUNN.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.009987,
-        "mae_model": 0.010009,
-        "mse_naive": 0.000171,
-        "mse_model": 0.000176,
-        "r2": -0.0314
+        "mae_naive": 0.010023,
+        "mae_model": 0.010094,
+        "mse_naive": 0.000172,
+        "mse_model": 0.000178,
+        "r2": -0.0364
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.013483,
-        "mae_model": 0.014775,
-        "mse_naive": 0.000288,
-        "mse_model": 0.000336,
-        "r2": -0.1656
+        "mae_naive": 0.013786,
+        "mae_model": 0.015195,
+        "mse_naive": 0.000295,
+        "mse_model": 0.000346,
+        "r2": -0.1739
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.016704,
-        "mae_model": 0.018237,
-        "mse_naive": 0.000434,
-        "mse_model": 0.00052,
-        "r2": -0.1976
+        "mae_naive": 0.016847,
+        "mae_model": 0.01861,
+        "mse_naive": 0.000438,
+        "mse_model": 0.00053,
+        "r2": -0.2089
       }
     }
   },
   "exp_predictions": {
     "EUNN.DE": {
-      "ref_price": 69.7,
+      "ref_price": 69.1,
       "horizons": {
         "d1": {
-          "champion_price": 70.2125,
-          "challenger_price": 69.8474,
-          "challenger_ret": 0.0021,
-          "interval_lo": 68.3597,
-          "interval_hi": 71.335
+          "champion_price": 69.5825,
+          "challenger_price": 69.4215,
+          "challenger_ret": 0.0047,
+          "interval_lo": 67.9467,
+          "interval_hi": 70.8963
         },
         "d2": {
-          "champion_price": 70.4248,
-          "challenger_price": 70.0741,
-          "challenger_ret": 0.0054,
-          "interval_lo": 68.0249,
-          "interval_hi": 72.1232
+          "champion_price": 69.7824,
+          "challenger_price": 69.5549,
+          "challenger_ret": 0.0066,
+          "interval_lo": 67.5042,
+          "interval_hi": 71.6056
         },
         "d3": {
-          "champion_price": 70.5877,
-          "challenger_price": 70.2637,
-          "challenger_ret": 0.0081,
-          "interval_lo": 67.4156,
-          "interval_hi": 73.1118
+          "champion_price": 69.9357,
+          "challenger_price": 69.7747,
+          "challenger_ret": 0.0098,
+          "interval_lo": 66.9573,
+          "interval_hi": 72.5921
         }
       }
     },
     "EXUS.MI": {
-      "ref_price": 39.5,
+      "ref_price": 39.005,
       "horizons": {
         "d1": {
-          "champion_price": 39.7218,
-          "challenger_price": 39.5309,
-          "challenger_ret": 0.0008,
-          "interval_lo": 39.0179,
-          "interval_hi": 40.0439
+          "champion_price": 39.2152,
+          "challenger_price": 38.932,
+          "challenger_ret": -0.0019,
+          "interval_lo": 38.4153,
+          "interval_hi": 39.4488
         },
         "d2": {
-          "champion_price": 39.8137,
-          "challenger_price": 39.6023,
-          "challenger_ret": 0.0026,
-          "interval_lo": 38.7829,
-          "interval_hi": 40.4217
+          "champion_price": 39.3022,
+          "challenger_price": 39.0536,
+          "challenger_ret": 0.0012,
+          "interval_lo": 38.241,
+          "interval_hi": 39.8662
         },
         "d3": {
-          "champion_price": 39.8841,
-          "challenger_price": 39.6981,
-          "challenger_ret": 0.005,
-          "interval_lo": 38.7167,
-          "interval_hi": 40.6796
+          "champion_price": 39.369,
+          "challenger_price": 38.889,
+          "challenger_ret": -0.003,
+          "interval_lo": 37.8148,
+          "interval_hi": 39.9631
         }
       }
     },
     "ICGA.DE": {
-      "ref_price": 4.493,
+      "ref_price": 4.4635,
       "horizons": {
         "d1": {
-          "champion_price": 4.4661,
-          "challenger_price": 4.5096,
-          "challenger_ret": 0.0037,
-          "interval_lo": 4.4135,
-          "interval_hi": 4.6057
+          "champion_price": 4.4375,
+          "challenger_price": 4.4769,
+          "challenger_ret": 0.003,
+          "interval_lo": 4.3815,
+          "interval_hi": 4.5724
         },
         "d2": {
-          "champion_price": 4.455,
-          "challenger_price": 4.4944,
-          "challenger_ret": 0.0003,
-          "interval_lo": 4.3576,
-          "interval_hi": 4.6311
+          "champion_price": 4.4267,
+          "challenger_price": 4.466,
+          "challenger_ret": 0.0005,
+          "interval_lo": 4.3389,
+          "interval_hi": 4.593
         },
         "d3": {
-          "champion_price": 4.4465,
-          "challenger_price": 4.504,
-          "challenger_ret": 0.0025,
-          "interval_lo": 4.3408,
-          "interval_hi": 4.6672
+          "champion_price": 4.4184,
+          "challenger_price": 4.4765,
+          "challenger_ret": 0.0029,
+          "interval_lo": 4.3152,
+          "interval_hi": 4.6378
         }
       }
     },
     "IS3N.DE": {
-      "ref_price": 43.0,
+      "ref_price": 43.104,
       "horizons": {
         "d1": {
-          "champion_price": 42.506,
-          "challenger_price": 42.9709,
+          "champion_price": 43.5594,
+          "challenger_price": 43.0742,
           "challenger_ret": -0.0007,
-          "interval_lo": 41.528,
-          "interval_hi": 44.4138
+          "interval_lo": 41.6278,
+          "interval_hi": 44.5206
         },
         "d2": {
-          "champion_price": 43.6986,
-          "challenger_price": 42.9764,
-          "challenger_ret": -0.0005,
-          "interval_lo": 41.0474,
-          "interval_hi": 44.9054
+          "champion_price": 43.7481,
+          "challenger_price": 43.1383,
+          "challenger_ret": 0.0008,
+          "interval_lo": 41.189,
+          "interval_hi": 45.0876
         },
         "d3": {
-          "champion_price": 43.8556,
-          "challenger_price": 43.2597,
-          "challenger_ret": 0.006,
-          "interval_lo": 40.9855,
-          "interval_hi": 45.5339
+          "champion_price": 42.3152,
+          "challenger_price": 43.4211,
+          "challenger_ret": 0.0074,
+          "interval_lo": 41.1354,
+          "interval_hi": 45.7068
         }
       }
     },
     "LYP6.DE": {
-      "ref_price": 315.5,
+      "ref_price": 311.25,
       "horizons": {
         "d1": {
-          "champion_price": 313.8625,
-          "challenger_price": 316.5834,
-          "challenger_ret": 0.0034,
-          "interval_lo": 312.0998,
-          "interval_hi": 321.0669
+          "champion_price": 309.6839,
+          "challenger_price": 311.768,
+          "challenger_ret": 0.0017,
+          "interval_lo": 307.3448,
+          "interval_hi": 316.1911
         },
         "d2": {
-          "champion_price": 313.1842,
-          "challenger_price": 317.1024,
-          "challenger_ret": 0.0051,
-          "interval_lo": 310.124,
-          "interval_hi": 324.0809
+          "champion_price": 313.4648,
+          "challenger_price": 310.0398,
+          "challenger_ret": -0.0039,
+          "interval_lo": 303.2511,
+          "interval_hi": 316.8284
         },
         "d3": {
-          "champion_price": 318.3362,
-          "challenger_price": 315.1461,
-          "challenger_ret": -0.0011,
-          "interval_lo": 308.0493,
-          "interval_hi": 322.2429
+          "champion_price": 313.9625,
+          "challenger_price": 307.7509,
+          "challenger_ret": -0.0112,
+          "interval_lo": 300.0826,
+          "interval_hi": 315.4191
         }
       }
     },
     "PPFB.DE": {
-      "ref_price": 66.74,
+      "ref_price": 65.72,
       "horizons": {
         "d1": {
-          "champion_price": 66.0787,
-          "challenger_price": 66.8535,
-          "challenger_ret": 0.0017,
-          "interval_lo": 64.7755,
-          "interval_hi": 68.9315
+          "champion_price": 65.0777,
+          "challenger_price": 65.9068,
+          "challenger_ret": 0.0028,
+          "interval_lo": 63.8605,
+          "interval_hi": 67.953
         },
         "d2": {
-          "champion_price": 65.8048,
-          "challenger_price": 67.305,
-          "challenger_ret": 0.0085,
-          "interval_lo": 64.92,
-          "interval_hi": 69.69
+          "champion_price": 66.6284,
+          "challenger_price": 66.3157,
+          "challenger_ret": 0.0091,
+          "interval_lo": 63.9785,
+          "interval_hi": 68.6529
         },
         "d3": {
-          "champion_price": 65.5947,
-          "challenger_price": 67.1152,
-          "challenger_ret": 0.0056,
-          "interval_lo": 63.8066,
-          "interval_hi": 70.4238
+          "champion_price": 66.8325,
+          "challenger_price": 66.2887,
+          "challenger_ret": 0.0087,
+          "interval_lo": 62.9993,
+          "interval_hi": 69.5781
         }
       }
     }
   },
   "anomalia": {
-    "date": "2026-12-16",
-    "alerta": true,
+    "date": "2026-12-17",
+    "alerta": false,
     "market": {
-      "vix_hoje": 25.4,
-      "vix_ontem": 24.61,
-      "regime_hoje": 2,
-      "regime_ontem": 1,
-      "variacao_1d": 0.0321,
-      "transicao": true,
+      "vix_hoje": 23.77,
+      "vix_ontem": 25.4,
+      "regime_hoje": 1,
+      "regime_ontem": 2,
+      "variacao_1d": -0.0642,
+      "transicao": false,
       "spike": false
     },
     "tickers": {
       "ICGA.DE": {
-        "retorno_1d": -0.0064,
-        "atr_pct": 0.0125,
-        "multiplo_atr": 0.52,
+        "retorno_1d": 0.0,
+        "atr_pct": 0.0117,
+        "multiplo_atr": 0.0,
         "alerta": false
       },
       "PPFB.DE": {
-        "retorno_1d": 0.0077,
-        "atr_pct": 0.02,
-        "multiplo_atr": 0.39,
+        "retorno_1d": -0.014,
+        "atr_pct": 0.0195,
+        "multiplo_atr": 0.72,
         "alerta": false
       },
       "EXUS.MI": {
-        "retorno_1d": -0.0113,
-        "atr_pct": 0.0116,
-        "multiplo_atr": 0.98,
+        "retorno_1d": -0.0075,
+        "atr_pct": 0.0108,
+        "multiplo_atr": 0.7,
         "alerta": false
       },
       "LYP6.DE": {
-        "retorno_1d": -0.0105,
-        "atr_pct": 0.0107,
-        "multiplo_atr": 0.98,
+        "retorno_1d": -0.0089,
+        "atr_pct": 0.0101,
+        "multiplo_atr": 0.89,
         "alerta": false
       },
       "IS3N.DE": {
-        "retorno_1d": -0.0184,
-        "atr_pct": 0.0233,
-        "multiplo_atr": 0.79,
+        "retorno_1d": 0.0053,
+        "atr_pct": 0.0211,
+        "multiplo_atr": 0.25,
         "alerta": false
       },
       "EUNN.DE": {
-        "retorno_1d": -0.0122,
-        "atr_pct": 0.0149,
-        "multiplo_atr": 0.82,
+        "retorno_1d": -0.0052,
+        "atr_pct": 0.014,
+        "multiplo_atr": 0.37,
         "alerta": false
       }
     },
-    "motivos": [
-      "VIX transitou pra regime alto (24.61→25.4)"
-    ],
-    "reasons_en": [
-      "VIX moved into the high-volatility regime (24.61 → 25.4)"
-    ]
+    "motivos": [],
+    "reasons_en": []
   }
 };
