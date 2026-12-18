@@ -3,157 +3,157 @@
     "ICGA.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.009506,
-        "mae_model": 0.009207,
-        "mse_naive": 0.000175,
-        "mse_model": 0.000165,
-        "r2": 0.0549
+        "mae_naive": 0.009548,
+        "mae_model": 0.009287,
+        "mse_naive": 0.000176,
+        "mse_model": 0.00017,
+        "r2": 0.0305
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.014041,
-        "mae_model": 0.013288,
-        "mse_naive": 0.000359,
-        "mse_model": 0.000329,
-        "r2": 0.0848
+        "mae_naive": 0.013892,
+        "mae_model": 0.013087,
+        "mse_naive": 0.000355,
+        "mse_model": 0.000314,
+        "r2": 0.116
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.017763,
-        "mae_model": 0.017913,
-        "mse_naive": 0.000517,
-        "mse_model": 0.000528,
-        "r2": -0.0217
+        "mae_naive": 0.017672,
+        "mae_model": 0.017824,
+        "mse_naive": 0.000516,
+        "mse_model": 0.000522,
+        "r2": -0.0105
       }
     },
     "PPFB.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.012268,
-        "mae_model": 0.01248,
-        "mse_naive": 0.000273,
-        "mse_model": 0.000299,
-        "r2": -0.0954
+        "mae_naive": 0.012396,
+        "mae_model": 0.012896,
+        "mse_naive": 0.000275,
+        "mse_model": 0.000311,
+        "r2": -0.1296
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.015282,
-        "mae_model": 0.015902,
-        "mse_naive": 0.000456,
-        "mse_model": 0.000464,
-        "r2": -0.0191
+        "mae_naive": 0.015104,
+        "mae_model": 0.015644,
+        "mse_naive": 0.000453,
+        "mse_model": 0.00046,
+        "r2": -0.0153
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.020027,
-        "mae_model": 0.020147,
-        "mse_naive": 0.000644,
-        "mse_model": 0.000677,
-        "r2": -0.0512
+        "mae_naive": 0.019884,
+        "mae_model": 0.020226,
+        "mse_naive": 0.000641,
+        "mse_model": 0.000696,
+        "r2": -0.0854
       }
     },
     "EXUS.MI": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007308,
-        "mae_model": 0.007494,
-        "mse_naive": 8e-05,
-        "mse_model": 8.5e-05,
-        "r2": -0.0643
+        "mae_naive": 0.007413,
+        "mae_model": 0.007659,
+        "mse_naive": 8.3e-05,
+        "mse_model": 9.3e-05,
+        "r2": -0.1191
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.009578,
-        "mae_model": 0.010025,
-        "mse_naive": 0.000154,
-        "mse_model": 0.000178,
-        "r2": -0.154
+        "mae_naive": 0.009495,
+        "mae_model": 0.009873,
+        "mse_naive": 0.000152,
+        "mse_model": 0.000173,
+        "r2": -0.1378
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.011232,
-        "mae_model": 0.011854,
-        "mse_naive": 0.000224,
-        "mse_model": 0.000246,
-        "r2": -0.0983
+        "mae_naive": 0.011116,
+        "mae_model": 0.011673,
+        "mse_naive": 0.000221,
+        "mse_model": 0.000242,
+        "r2": -0.0932
       }
     },
     "LYP6.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007058,
-        "mae_model": 0.007138,
-        "mse_naive": 7.8e-05,
-        "mse_model": 8e-05,
-        "r2": -0.0311
+        "mae_naive": 0.00715,
+        "mae_model": 0.007168,
+        "mse_naive": 7.9e-05,
+        "mse_model": 8.3e-05,
+        "r2": -0.0435
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.009764,
-        "mae_model": 0.009614,
-        "mse_naive": 0.000149,
-        "mse_model": 0.000149,
-        "r2": -0.0003
+        "mae_naive": 0.009654,
+        "mae_model": 0.009493,
+        "mse_naive": 0.000148,
+        "mse_model": 0.000148,
+        "r2": -0.0042
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.011147,
-        "mae_model": 0.011617,
+        "mae_naive": 0.011157,
+        "mae_model": 0.01144,
         "mse_naive": 0.000202,
-        "mse_model": 0.000216,
-        "r2": -0.0654
+        "mse_model": 0.000207,
+        "r2": -0.0215
       }
     },
     "IS3N.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.015271,
-        "mae_model": 0.01649,
-        "mse_naive": 0.0004,
-        "mse_model": 0.000505,
-        "r2": -0.2609
+        "mae_naive": 0.015686,
+        "mae_model": 0.016717,
+        "mse_naive": 0.000419,
+        "mse_model": 0.000479,
+        "r2": -0.1448
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.019575,
-        "mae_model": 0.022493,
-        "mse_naive": 0.000663,
-        "mse_model": 0.000859,
-        "r2": -0.2966
+        "mae_naive": 0.019979,
+        "mae_model": 0.023217,
+        "mse_naive": 0.000686,
+        "mse_model": 0.000894,
+        "r2": -0.3035
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.024252,
-        "mae_model": 0.027435,
-        "mse_naive": 0.000923,
-        "mse_model": 0.00119,
-        "r2": -0.2895
+        "mae_naive": 0.024384,
+        "mae_model": 0.027462,
+        "mse_naive": 0.000927,
+        "mse_model": 0.001181,
+        "r2": -0.2738
       }
     },
     "EUNN.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.010023,
-        "mae_model": 0.010094,
-        "mse_naive": 0.000172,
-        "mse_model": 0.000178,
-        "r2": -0.0364
+        "mae_naive": 0.010251,
+        "mae_model": 0.010292,
+        "mse_naive": 0.000184,
+        "mse_model": 0.000183,
+        "r2": 0.0084
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.013786,
-        "mae_model": 0.015195,
-        "mse_naive": 0.000295,
-        "mse_model": 0.000346,
-        "r2": -0.1739
+        "mae_naive": 0.013871,
+        "mae_model": 0.015034,
+        "mse_naive": 0.0003,
+        "mse_model": 0.000342,
+        "r2": -0.1425
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.016847,
-        "mae_model": 0.01861,
-        "mse_naive": 0.000438,
-        "mse_model": 0.00053,
-        "r2": -0.2089
+        "mae_naive": 0.016823,
+        "mae_model": 0.018436,
+        "mse_naive": 0.000437,
+        "mse_model": 0.000506,
+        "r2": -0.1562
       }
     }
   }

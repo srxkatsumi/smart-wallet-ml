@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "alerta": false,
   "market": {
-    "vix_hoje": 23.77,
-    "vix_ontem": 25.4,
+    "vix_hoje": 20.38,
+    "vix_ontem": 23.77,
     "regime_hoje": 1,
-    "regime_ontem": 2,
-    "variacao_1d": -0.0642,
+    "regime_ontem": 1,
+    "variacao_1d": -0.1426,
     "transicao": false,
     "spike": false
   },
   "tickers": {
     "ICGA.DE": {
-      "retorno_1d": 0.0,
-      "atr_pct": 0.0117,
-      "multiplo_atr": 0.0,
+      "retorno_1d": 0.0087,
+      "atr_pct": 0.0095,
+      "multiplo_atr": 0.92,
       "alerta": false
     },
     "PPFB.DE": {
-      "retorno_1d": -0.014,
-      "atr_pct": 0.0195,
+      "retorno_1d": 0.0132,
+      "atr_pct": 0.0185,
       "multiplo_atr": 0.72,
       "alerta": false
     },
     "EXUS.MI": {
-      "retorno_1d": -0.0075,
+      "retorno_1d": 0.0161,
       "atr_pct": 0.0108,
-      "multiplo_atr": 0.7,
+      "multiplo_atr": 1.5,
       "alerta": false
     },
     "LYP6.DE": {
-      "retorno_1d": -0.0089,
-      "atr_pct": 0.0101,
-      "multiplo_atr": 0.89,
+      "retorno_1d": 0.0116,
+      "atr_pct": 0.01,
+      "multiplo_atr": 1.15,
       "alerta": false
     },
     "IS3N.DE": {
-      "retorno_1d": 0.0053,
+      "retorno_1d": 0.035,
       "atr_pct": 0.0211,
-      "multiplo_atr": 0.25,
+      "multiplo_atr": 1.66,
       "alerta": false
     },
     "EUNN.DE": {
-      "retorno_1d": -0.0052,
-      "atr_pct": 0.014,
-      "multiplo_atr": 0.37,
+      "retorno_1d": 0.0318,
+      "atr_pct": 0.0143,
+      "multiplo_atr": 2.23,
       "alerta": false
     }
   },
