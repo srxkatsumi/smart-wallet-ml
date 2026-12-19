@@ -1,16 +1,16 @@
 {
-  "last_processed_date": "2026-12-17",
+  "last_processed_date": "2026-12-18",
   "learned": {
     "FEARFUL": {
       "RET_UP": -0.001143286684986706,
-      "RET_DOWN": 0.03682563255686615,
-      "VOL_SPIKE": 0.01824487408567966,
-      "VIX_SPIKE": 0.022545854447870932,
+      "RET_DOWN": 0.024141857289162703,
+      "VOL_SPIKE": 0.010247283665418255,
+      "VIX_SPIKE": 0.02036283869540162,
       "STREAK_UP": -0.007868718993272183,
-      "STREAK_DOWN": 0.035196945879990664,
-      "ANOMALY": 0.04686486876116311,
-      "DISAGREEMENT": 0.028122929318629013,
-      "CALM_STREAK": 0.035110491394708704
+      "STREAK_DOWN": 0.027036139328703516,
+      "ANOMALY": 0.02646285238294524,
+      "DISAGREEMENT": 0.016886480448670676,
+      "CALM_STREAK": 0.03103008811906513
     },
     "EUPHORIC": {
       "RET_UP": 0.0008816266576020695,
@@ -24,29 +24,12 @@
       "CALM_STREAK": -0.005210847823902502
     }
   },
-  "pending": [
-    {
-      "date": "2026-12-15",
-      "pool": "FEARFUL",
-      "eligibility": {
-        "RET_UP": 0.0,
-        "RET_DOWN": 0.6216922402456859,
-        "VOL_SPIKE": 0.392,
-        "VIX_SPIKE": 0.107,
-        "STREAK_UP": 0.0,
-        "STREAK_DOWN": 0.4,
-        "ANOMALY": 1.0,
-        "DISAGREEMENT": 0.5507518796992481,
-        "CALM_STREAK": 0.2
-      }
-    }
-  ],
+  "pending": [],
   "recent_alertas": [
     false,
     false,
     false,
     false,
-    false,
     true,
     false,
     false,
@@ -55,19 +38,11 @@
     false,
     false,
     true,
+    false,
     false,
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-11-02",
-      "mood": {
-        "CALM": 0.3756626611656808,
-        "FEARFUL": 0.2775263502976838,
-        "EUPHORIC": 0.0066665679029903665,
-        "CONFUSED": 0.23234481526335568
-      }
-    },
     {
       "date": "2026-11-04",
       "mood": {
@@ -327,6 +302,15 @@
         "FEARFUL": 0.405321308689463,
         "EUPHORIC": 0.10296710732236511,
         "CONFUSED": 0.38705661639584205
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "mood": {
+        "CALM": 0.0,
+        "FEARFUL": 0.14888503362331795,
+        "EUPHORIC": 0.20696649972945258,
+        "CONFUSED": 0.33341606533224616
       }
     }
   ]

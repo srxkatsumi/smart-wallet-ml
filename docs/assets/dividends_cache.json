@@ -1,7 +1,7 @@
 {
   "0883.HK": {
     "pays_dividends": true,
-    "yield_pct": 6.94,
+    "yield_pct": 6.98,
     "rate": 1.296,
     "currency": "HKD",
     "is_pence": false,
@@ -10,7 +10,7 @@
   },
   "0939.HK": {
     "pays_dividends": true,
-    "yield_pct": 4.78,
+    "yield_pct": 4.75,
     "rate": 0.404,
     "currency": "HKD",
     "is_pence": false,
@@ -37,7 +37,7 @@
   },
   "2020.HK": {
     "pays_dividends": true,
-    "yield_pct": 3.16,
+    "yield_pct": 3.3,
     "rate": 2.259,
     "currency": "HKD",
     "is_pence": false,
@@ -46,7 +46,7 @@
   },
   "2318.HK": {
     "pays_dividends": true,
-    "yield_pct": 6.11,
+    "yield_pct": 6.35,
     "rate": 2.73,
     "currency": "HKD",
     "is_pence": false,
@@ -64,7 +64,7 @@
   },
   "4063.T": {
     "pays_dividends": true,
-    "yield_pct": 2.03,
+    "yield_pct": 2.06,
     "rate": 111.0,
     "currency": "JPY",
     "is_pence": false,
@@ -73,7 +73,7 @@
   },
   "4502.T": {
     "pays_dividends": true,
-    "yield_pct": 2.83,
+    "yield_pct": 3.01,
     "rate": 202.0,
     "currency": "JPY",
     "is_pence": false,
@@ -82,7 +82,7 @@
   },
   "6098.T": {
     "pays_dividends": true,
-    "yield_pct": 0.15,
+    "yield_pct": 0.16,
     "rate": 25.5,
     "currency": "JPY",
     "is_pence": false,
@@ -91,7 +91,7 @@
   },
   "6501.T": {
     "pays_dividends": true,
-    "yield_pct": 1.05,
+    "yield_pct": 1.04,
     "rate": 59.0,
     "currency": "JPY",
     "is_pence": false,
@@ -100,7 +100,7 @@
   },
   "6857.T": {
     "pays_dividends": true,
-    "yield_pct": 0.36,
+    "yield_pct": 0.33,
     "rate": 79.0,
     "currency": "JPY",
     "is_pence": false,
@@ -118,7 +118,7 @@
   },
   "7974.T": {
     "pays_dividends": true,
-    "yield_pct": 2.8,
+    "yield_pct": 2.81,
     "rate": 253.0,
     "currency": "JPY",
     "is_pence": false,
@@ -127,7 +127,7 @@
   },
   "8035.T": {
     "pays_dividends": true,
-    "yield_pct": 1.94,
+    "yield_pct": 1.81,
     "rate": 155.8,
     "currency": "JPY",
     "is_pence": false,
@@ -136,7 +136,7 @@
   },
   "8058.T": {
     "pays_dividends": true,
-    "yield_pct": 2.39,
+    "yield_pct": 2.54,
     "rate": 117.0,
     "currency": "JPY",
     "is_pence": false,
@@ -145,7 +145,7 @@
   },
   "9983.T": {
     "pays_dividends": true,
-    "yield_pct": 1.13,
+    "yield_pct": 1.18,
     "rate": 850.0,
     "currency": "JPY",
     "is_pence": false,
@@ -154,7 +154,7 @@
   },
   "9984.T": {
     "pays_dividends": true,
-    "yield_pct": 0.32,
+    "yield_pct": 0.26,
     "rate": 11.0,
     "currency": "JPY",
     "is_pence": false,
@@ -172,7 +172,7 @@
   },
   "AAPL": {
     "pays_dividends": true,
-    "yield_pct": 0.32,
+    "yield_pct": 0.33,
     "rate": 1.06,
     "currency": "USD",
     "is_pence": false,
@@ -190,7 +190,7 @@
   },
   "ABBV": {
     "pays_dividends": true,
-    "yield_pct": 2.36,
+    "yield_pct": 2.43,
     "rate": 6.92,
     "currency": "USD",
     "is_pence": false,
@@ -226,7 +226,7 @@
   },
   "ADS.DE": {
     "pays_dividends": true,
-    "yield_pct": 1.65,
+    "yield_pct": 1.77,
     "rate": 2.8,
     "currency": "EUR",
     "is_pence": false,
@@ -244,7 +244,7 @@
   },
   "AEM": {
     "pays_dividends": true,
-    "yield_pct": 1.04,
+    "yield_pct": 1.07,
     "rate": 1.75,
     "currency": "USD",
     "is_pence": false,
@@ -253,7 +253,7 @@
   },
   "AEP": {
     "pays_dividends": true,
-    "yield_pct": 3.13,
+    "yield_pct": 3.14,
     "rate": 3.8,
     "currency": "USD",
     "is_pence": false,
@@ -271,7 +271,7 @@
   },
   "AG": {
     "pays_dividends": true,
-    "yield_pct": 0.47,
+    "yield_pct": 0.51,
     "rate": 0.055,
     "currency": "USD",
     "is_pence": false,
@@ -298,7 +298,7 @@
   },
   "AIR.PA": {
     "pays_dividends": true,
-    "yield_pct": 1.59,
+    "yield_pct": 1.63,
     "rate": 3.2,
     "currency": "EUR",
     "is_pence": false,
@@ -325,7 +325,7 @@
   },
   "ALV.DE": {
     "pays_dividends": true,
-    "yield_pct": 3.62,
+    "yield_pct": 3.77,
     "rate": 0.0,
     "currency": "EUR",
     "is_pence": false,
@@ -334,8 +334,8 @@
   },
   "AMAT": {
     "pays_dividends": true,
-    "yield_pct": 0.71,
-    "rate": 0.0,
+    "yield_pct": 0.65,
+    "rate": 2.05,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -370,7 +370,7 @@
   },
   "AMS.MC": {
     "pays_dividends": true,
-    "yield_pct": 2.48,
+    "yield_pct": 2.49,
     "rate": 1.01,
     "currency": "EUR",
     "is_pence": false,
@@ -379,7 +379,7 @@
   },
   "AMT": {
     "pays_dividends": true,
-    "yield_pct": 3.81,
+    "yield_pct": 3.65,
     "rate": 7.07,
     "currency": "USD",
     "is_pence": false,
@@ -415,7 +415,7 @@
   },
   "ARCO": {
     "pays_dividends": true,
-    "yield_pct": 4.43,
+    "yield_pct": 4.38,
     "rate": 0.28,
     "currency": "USD",
     "is_pence": false,
@@ -496,7 +496,7 @@
   },
   "ASML": {
     "pays_dividends": true,
-    "yield_pct": 0.75,
+    "yield_pct": 0.67,
     "rate": 7.5,
     "currency": "USD",
     "is_pence": false,
@@ -505,8 +505,8 @@
   },
   "AVGO": {
     "pays_dividends": true,
-    "yield_pct": 0.81,
-    "rate": 2.6,
+    "yield_pct": 0.74,
+    "rate": 2.67,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -514,7 +514,7 @@
   },
   "AXP": {
     "pays_dividends": true,
-    "yield_pct": 1.26,
+    "yield_pct": 1.27,
     "rate": 3.67,
     "currency": "USD",
     "is_pence": false,
@@ -523,7 +523,7 @@
   },
   "AZN": {
     "pays_dividends": true,
-    "yield_pct": 1.74,
+    "yield_pct": 1.82,
     "rate": 3.23,
     "currency": "USD",
     "is_pence": false,
@@ -541,7 +541,7 @@
   },
   "BABA": {
     "pays_dividends": true,
-    "yield_pct": 1.23,
+    "yield_pct": 1.26,
     "rate": 7.242,
     "currency": "USD",
     "is_pence": false,
@@ -550,7 +550,7 @@
   },
   "BAC": {
     "pays_dividends": true,
-    "yield_pct": 2.82,
+    "yield_pct": 2.78,
     "rate": 1.16,
     "currency": "USD",
     "is_pence": false,
@@ -559,7 +559,7 @@
   },
   "BAM": {
     "pays_dividends": true,
-    "yield_pct": 3.94,
+    "yield_pct": 4.03,
     "rate": 1.945,
     "currency": "USD",
     "is_pence": false,
@@ -568,7 +568,7 @@
   },
   "BAS.DE": {
     "pays_dividends": true,
-    "yield_pct": 4.31,
+    "yield_pct": 4.59,
     "rate": 2.25,
     "currency": "EUR",
     "is_pence": false,
@@ -604,7 +604,7 @@
   },
   "BBVA.MC": {
     "pays_dividends": true,
-    "yield_pct": 4.46,
+    "yield_pct": 4.64,
     "rate": 0.97,
     "currency": "EUR",
     "is_pence": false,
@@ -613,7 +613,7 @@
   },
   "BCS": {
     "pays_dividends": true,
-    "yield_pct": 2.96,
+    "yield_pct": 3.02,
     "rate": 0.115,
     "currency": "USD",
     "is_pence": false,
@@ -622,7 +622,7 @@
   },
   "BEKE": {
     "pays_dividends": true,
-    "yield_pct": 1.47,
+    "yield_pct": 1.53,
     "rate": 1.931,
     "currency": "USD",
     "is_pence": false,
@@ -640,7 +640,7 @@
   },
   "BHP": {
     "pays_dividends": true,
-    "yield_pct": 5.36,
+    "yield_pct": 5.38,
     "rate": 1.72,
     "currency": "USD",
     "is_pence": false,
@@ -648,8 +648,8 @@
     "distribution": null
   },
   "BIDU": {
-    "pays_dividends": false,
-    "yield_pct": 0.0,
+    "pays_dividends": true,
+    "yield_pct": 1.42,
     "rate": 0.0,
     "currency": "USD",
     "is_pence": false,
@@ -703,7 +703,7 @@
   },
   "BKNG": {
     "pays_dividends": true,
-    "yield_pct": 1.11,
+    "yield_pct": 1.13,
     "rate": 1.656,
     "currency": "USD",
     "is_pence": false,
@@ -721,7 +721,7 @@
   },
   "BMW.DE": {
     "pays_dividends": true,
-    "yield_pct": 7.73,
+    "yield_pct": 7.55,
     "rate": 4.4,
     "currency": "EUR",
     "is_pence": false,
@@ -730,7 +730,7 @@
   },
   "BMY": {
     "pays_dividends": true,
-    "yield_pct": 4.16,
+    "yield_pct": 4.71,
     "rate": 2.52,
     "currency": "USD",
     "is_pence": false,
@@ -766,7 +766,7 @@
   },
   "BNP.PA": {
     "pays_dividends": true,
-    "yield_pct": 6.82,
+    "yield_pct": 7.11,
     "rate": 5.8,
     "currency": "EUR",
     "is_pence": false,
@@ -793,7 +793,7 @@
   },
   "BP": {
     "pays_dividends": true,
-    "yield_pct": 4.7,
+    "yield_pct": 5.02,
     "rate": 0.34,
     "currency": "USD",
     "is_pence": false,
@@ -820,7 +820,7 @@
   },
   "BTI": {
     "pays_dividends": true,
-    "yield_pct": 5.72,
+    "yield_pct": 5.87,
     "rate": 2.45,
     "currency": "USD",
     "is_pence": false,
@@ -847,7 +847,7 @@
   },
   "C": {
     "pays_dividends": true,
-    "yield_pct": 2.46,
+    "yield_pct": 2.48,
     "rate": 2.47,
     "currency": "USD",
     "is_pence": false,
@@ -856,7 +856,7 @@
   },
   "CABK.MC": {
     "pays_dividends": true,
-    "yield_pct": 4.67,
+    "yield_pct": 4.93,
     "rate": 0.517,
     "currency": "EUR",
     "is_pence": false,
@@ -865,7 +865,7 @@
   },
   "CAT": {
     "pays_dividends": true,
-    "yield_pct": 1.23,
+    "yield_pct": 1.14,
     "rate": 6.28,
     "currency": "USD",
     "is_pence": false,
@@ -874,7 +874,7 @@
   },
   "CB": {
     "pays_dividends": true,
-    "yield_pct": 1.11,
+    "yield_pct": 1.16,
     "rate": 3.98,
     "currency": "USD",
     "is_pence": false,
@@ -883,7 +883,7 @@
   },
   "CCI": {
     "pays_dividends": true,
-    "yield_pct": 4.93,
+    "yield_pct": 4.82,
     "rate": 4.25,
     "currency": "USD",
     "is_pence": false,
@@ -892,7 +892,7 @@
   },
   "CCL": {
     "pays_dividends": true,
-    "yield_pct": 2.06,
+    "yield_pct": 2.05,
     "rate": 0.45,
     "currency": "USD",
     "is_pence": false,
@@ -928,7 +928,7 @@
   },
   "CI": {
     "pays_dividends": true,
-    "yield_pct": 2.35,
+    "yield_pct": 2.46,
     "rate": 6.19,
     "currency": "USD",
     "is_pence": false,
@@ -946,7 +946,7 @@
   },
   "CL": {
     "pays_dividends": true,
-    "yield_pct": 2.16,
+    "yield_pct": 2.25,
     "rate": 2.1,
     "currency": "USD",
     "is_pence": false,
@@ -964,7 +964,7 @@
   },
   "CMCSA": {
     "pays_dividends": true,
-    "yield_pct": 5.02,
+    "yield_pct": 5.17,
     "rate": 1.32,
     "currency": "USD",
     "is_pence": false,
@@ -982,7 +982,7 @@
   },
   "CNI": {
     "pays_dividends": true,
-    "yield_pct": 2.11,
+    "yield_pct": 2.14,
     "rate": 3.633,
     "currency": "USD",
     "is_pence": false,
@@ -1000,7 +1000,7 @@
   },
   "COP": {
     "pays_dividends": true,
-    "yield_pct": 2.75,
+    "yield_pct": 2.93,
     "rate": 3.36,
     "currency": "USD",
     "is_pence": false,
@@ -1027,8 +1027,8 @@
   },
   "COST": {
     "pays_dividends": true,
-    "yield_pct": 0.55,
-    "rate": 5.54,
+    "yield_pct": 0.58,
+    "rate": 4.24,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -1072,8 +1072,8 @@
   },
   "CRM": {
     "pays_dividends": true,
-    "yield_pct": 1.04,
-    "rate": 1.712,
+    "yield_pct": 1.11,
+    "rate": 1.736,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -1099,7 +1099,7 @@
   },
   "CSX": {
     "pays_dividends": true,
-    "yield_pct": 1.16,
+    "yield_pct": 1.19,
     "rate": 0.55,
     "currency": "USD",
     "is_pence": false,
@@ -1108,7 +1108,7 @@
   },
   "CVS": {
     "pays_dividends": true,
-    "yield_pct": 3.24,
+    "yield_pct": 3.4,
     "rate": 2.66,
     "currency": "USD",
     "is_pence": false,
@@ -1117,7 +1117,7 @@
   },
   "CVX": {
     "pays_dividends": true,
-    "yield_pct": 3.39,
+    "yield_pct": 3.62,
     "rate": 7.05,
     "currency": "USD",
     "is_pence": false,
@@ -1126,7 +1126,7 @@
   },
   "D": {
     "pays_dividends": true,
-    "yield_pct": 4.07,
+    "yield_pct": 4.13,
     "rate": 2.67,
     "currency": "USD",
     "is_pence": false,
@@ -1144,7 +1144,7 @@
   },
   "DB1.DE": {
     "pays_dividends": true,
-    "yield_pct": 1.3,
+    "yield_pct": 1.37,
     "rate": 4.2,
     "currency": "EUR",
     "is_pence": false,
@@ -1180,7 +1180,7 @@
   },
   "DE": {
     "pays_dividends": true,
-    "yield_pct": 1.07,
+    "yield_pct": 1.11,
     "rate": 6.48,
     "currency": "USD",
     "is_pence": false,
@@ -1189,8 +1189,8 @@
   },
   "DELL": {
     "pays_dividends": true,
-    "yield_pct": 0.76,
-    "rate": 0.525,
+    "yield_pct": 0.72,
+    "rate": 2.415,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -1198,7 +1198,7 @@
   },
   "DEO": {
     "pays_dividends": true,
-    "yield_pct": 1.96,
+    "yield_pct": 2.04,
     "rate": 0.5,
     "currency": "USD",
     "is_pence": false,
@@ -1252,7 +1252,7 @@
   },
   "DIS": {
     "pays_dividends": true,
-    "yield_pct": 1.51,
+    "yield_pct": 1.58,
     "rate": 2.0,
     "currency": "USD",
     "is_pence": false,
@@ -1279,7 +1279,7 @@
   },
   "DLR": {
     "pays_dividends": true,
-    "yield_pct": 3.02,
+    "yield_pct": 2.83,
     "rate": 4.88,
     "currency": "USD",
     "is_pence": false,
@@ -1306,7 +1306,7 @@
   },
   "DTE.DE": {
     "pays_dividends": true,
-    "yield_pct": 3.71,
+    "yield_pct": 3.66,
     "rate": 1.0,
     "currency": "EUR",
     "is_pence": false,
@@ -1315,7 +1315,7 @@
   },
   "DUK": {
     "pays_dividends": true,
-    "yield_pct": 3.36,
+    "yield_pct": 3.46,
     "rate": 4.28,
     "currency": "USD",
     "is_pence": false,
@@ -1324,7 +1324,7 @@
   },
   "DVN": {
     "pays_dividends": true,
-    "yield_pct": 2.97,
+    "yield_pct": 3.21,
     "rate": 1.12,
     "currency": "USD",
     "is_pence": false,
@@ -1351,7 +1351,7 @@
   },
   "EBAY": {
     "pays_dividends": true,
-    "yield_pct": 1.22,
+    "yield_pct": 1.24,
     "rate": 1.22,
     "currency": "USD",
     "is_pence": false,
@@ -1369,7 +1369,7 @@
   },
   "ECO": {
     "pays_dividends": true,
-    "yield_pct": 18.46,
+    "yield_pct": 20.26,
     "rate": 15.8,
     "currency": "USD",
     "is_pence": false,
@@ -1378,7 +1378,7 @@
   },
   "EDU": {
     "pays_dividends": true,
-    "yield_pct": 3.4,
+    "yield_pct": 3.54,
     "rate": 2.0,
     "currency": "USD",
     "is_pence": false,
@@ -1414,7 +1414,7 @@
   },
   "EL.PA": {
     "pays_dividends": true,
-    "yield_pct": 2.31,
+    "yield_pct": 2.51,
     "rate": 4.0,
     "currency": "EUR",
     "is_pence": false,
@@ -1450,7 +1450,7 @@
   },
   "ENEL.MI": {
     "pays_dividends": true,
-    "yield_pct": 4.88,
+    "yield_pct": 4.9,
     "rate": 0.505,
     "currency": "EUR",
     "is_pence": false,
@@ -1459,7 +1459,7 @@
   },
   "EOG": {
     "pays_dividends": true,
-    "yield_pct": 2.97,
+    "yield_pct": 3.17,
     "rate": 4.08,
     "currency": "USD",
     "is_pence": false,
@@ -1477,7 +1477,7 @@
   },
   "EQIX": {
     "pays_dividends": true,
-    "yield_pct": 2.11,
+    "yield_pct": 1.97,
     "rate": 20.17,
     "currency": "USD",
     "is_pence": false,
@@ -1702,7 +1702,7 @@
   },
   "EXC": {
     "pays_dividends": true,
-    "yield_pct": 3.78,
+    "yield_pct": 3.88,
     "rate": 1.66,
     "currency": "USD",
     "is_pence": false,
@@ -1720,7 +1720,7 @@
   },
   "EXPE": {
     "pays_dividends": true,
-    "yield_pct": 0.77,
+    "yield_pct": 0.82,
     "rate": 1.84,
     "currency": "USD",
     "is_pence": false,
@@ -1756,7 +1756,7 @@
   },
   "F": {
     "pays_dividends": true,
-    "yield_pct": 5.26,
+    "yield_pct": 5.17,
     "rate": 0.6,
     "currency": "USD",
     "is_pence": false,
@@ -1774,7 +1774,7 @@
   },
   "FANG": {
     "pays_dividends": true,
-    "yield_pct": 2.61,
+    "yield_pct": 2.84,
     "rate": 4.43,
     "currency": "USD",
     "is_pence": false,
@@ -1819,7 +1819,7 @@
   },
   "FCX": {
     "pays_dividends": true,
-    "yield_pct": 1.17,
+    "yield_pct": 1.19,
     "rate": 0.6,
     "currency": "USD",
     "is_pence": false,
@@ -1891,7 +1891,7 @@
   },
   "FOXA": {
     "pays_dividends": true,
-    "yield_pct": 0.82,
+    "yield_pct": 0.85,
     "rate": 0.57,
     "currency": "USD",
     "is_pence": false,
@@ -1918,7 +1918,7 @@
   },
   "FUTU": {
     "pays_dividends": true,
-    "yield_pct": 2.95,
+    "yield_pct": 2.9,
     "rate": 0.0,
     "currency": "USD",
     "is_pence": false,
@@ -1972,7 +1972,7 @@
   },
   "GD": {
     "pays_dividends": true,
-    "yield_pct": 1.69,
+    "yield_pct": 1.77,
     "rate": 6.27,
     "currency": "USD",
     "is_pence": false,
@@ -1999,7 +1999,7 @@
   },
   "GE": {
     "pays_dividends": true,
-    "yield_pct": 0.56,
+    "yield_pct": 0.57,
     "rate": 1.77,
     "currency": "USD",
     "is_pence": false,
@@ -2008,7 +2008,7 @@
   },
   "GILD": {
     "pays_dividends": true,
-    "yield_pct": 1.94,
+    "yield_pct": 2.12,
     "rate": 3.25,
     "currency": "USD",
     "is_pence": false,
@@ -2017,7 +2017,7 @@
   },
   "GIS": {
     "pays_dividends": true,
-    "yield_pct": 7.65,
+    "yield_pct": 7.92,
     "rate": 2.44,
     "currency": "USD",
     "is_pence": false,
@@ -2044,7 +2044,7 @@
   },
   "GM": {
     "pays_dividends": true,
-    "yield_pct": 0.88,
+    "yield_pct": 0.86,
     "rate": 0.69,
     "currency": "USD",
     "is_pence": false,
@@ -2053,7 +2053,7 @@
   },
   "GOLD": {
     "pays_dividends": true,
-    "yield_pct": 2.03,
+    "yield_pct": 2.13,
     "rate": 0.8,
     "currency": "USD",
     "is_pence": false,
@@ -2062,7 +2062,7 @@
   },
   "GOOGL": {
     "pays_dividends": true,
-    "yield_pct": 0.32,
+    "yield_pct": 0.31,
     "rate": 0.86,
     "currency": "USD",
     "is_pence": false,
@@ -2089,7 +2089,7 @@
   },
   "GS": {
     "pays_dividends": true,
-    "yield_pct": 2.53,
+    "yield_pct": 2.46,
     "rate": 18.0,
     "currency": "USD",
     "is_pence": false,
@@ -2107,7 +2107,7 @@
   },
   "GSK": {
     "pays_dividends": true,
-    "yield_pct": 3.63,
+    "yield_pct": 3.8,
     "rate": 0.69,
     "currency": "USD",
     "is_pence": false,
@@ -2143,7 +2143,7 @@
   },
   "HAL": {
     "pays_dividends": true,
-    "yield_pct": 2.25,
+    "yield_pct": 2.37,
     "rate": 0.68,
     "currency": "USD",
     "is_pence": false,
@@ -2161,7 +2161,7 @@
   },
   "HDB": {
     "pays_dividends": true,
-    "yield_pct": 1.47,
+    "yield_pct": 1.42,
     "rate": 13.0,
     "currency": "USD",
     "is_pence": false,
@@ -2206,7 +2206,7 @@
   },
   "HLT": {
     "pays_dividends": true,
-    "yield_pct": 0.16,
+    "yield_pct": 0.17,
     "rate": 0.6,
     "currency": "USD",
     "is_pence": false,
@@ -2215,7 +2215,7 @@
   },
   "HMC": {
     "pays_dividends": true,
-    "yield_pct": 1.96,
+    "yield_pct": 3.95,
     "rate": 70.0,
     "currency": "USD",
     "is_pence": false,
@@ -2233,7 +2233,7 @@
   },
   "HON": {
     "pays_dividends": true,
-    "yield_pct": 1.23,
+    "yield_pct": 1.27,
     "rate": 7.84,
     "currency": "USD",
     "is_pence": false,
@@ -2251,7 +2251,7 @@
   },
   "HSBC": {
     "pays_dividends": true,
-    "yield_pct": 2.51,
+    "yield_pct": 2.64,
     "rate": 0.75,
     "currency": "USD",
     "is_pence": false,
@@ -2260,7 +2260,7 @@
   },
   "HSY": {
     "pays_dividends": true,
-    "yield_pct": 3.25,
+    "yield_pct": 3.44,
     "rate": 5.726,
     "currency": "USD",
     "is_pence": false,
@@ -2269,7 +2269,7 @@
   },
   "HTHT": {
     "pays_dividends": true,
-    "yield_pct": 4.05,
+    "yield_pct": 4.19,
     "rate": 3.189,
     "currency": "USD",
     "is_pence": false,
@@ -2350,7 +2350,7 @@
   },
   "IBE.MC": {
     "pays_dividends": true,
-    "yield_pct": 2.94,
+    "yield_pct": 2.9,
     "rate": 0.702,
     "currency": "EUR",
     "is_pence": false,
@@ -2449,7 +2449,7 @@
   },
   "IFX.DE": {
     "pays_dividends": true,
-    "yield_pct": 0.76,
+    "yield_pct": 0.73,
     "rate": 0.38,
     "currency": "EUR",
     "is_pence": false,
@@ -2530,7 +2530,7 @@
   },
   "INFY": {
     "pays_dividends": true,
-    "yield_pct": 4.22,
+    "yield_pct": 4.61,
     "rate": 0.53,
     "currency": "USD",
     "is_pence": false,
@@ -2539,7 +2539,7 @@
   },
   "INGA.AS": {
     "pays_dividends": true,
-    "yield_pct": 4.12,
+    "yield_pct": 4.36,
     "rate": 1.486,
     "currency": "EUR",
     "is_pence": false,
@@ -2593,7 +2593,7 @@
   },
   "ISP.MI": {
     "pays_dividends": true,
-    "yield_pct": 7.58,
+    "yield_pct": 7.94,
     "rate": 0.41,
     "currency": "EUR",
     "is_pence": false,
@@ -2629,7 +2629,7 @@
   },
   "ITUB": {
     "pays_dividends": true,
-    "yield_pct": 2.57,
+    "yield_pct": 2.55,
     "rate": 2.955,
     "currency": "USD",
     "is_pence": false,
@@ -2638,7 +2638,7 @@
   },
   "ITX.MC": {
     "pays_dividends": true,
-    "yield_pct": 1.11,
+    "yield_pct": 1.1,
     "rate": 1.2,
     "currency": "EUR",
     "is_pence": false,
@@ -2719,7 +2719,7 @@
   },
   "JNJ": {
     "pays_dividends": true,
-    "yield_pct": 2.08,
+    "yield_pct": 2.12,
     "rate": 5.28,
     "currency": "USD",
     "is_pence": false,
@@ -2728,7 +2728,7 @@
   },
   "JPM": {
     "pays_dividends": true,
-    "yield_pct": 2.18,
+    "yield_pct": 2.19,
     "rate": 6.15,
     "currency": "USD",
     "is_pence": false,
@@ -2773,7 +2773,7 @@
   },
   "KLAC": {
     "pays_dividends": true,
-    "yield_pct": 0.68,
+    "yield_pct": 0.61,
     "rate": 0.84,
     "currency": "USD",
     "is_pence": false,
@@ -2791,7 +2791,7 @@
   },
   "KO": {
     "pays_dividends": true,
-    "yield_pct": 2.23,
+    "yield_pct": 2.28,
     "rate": 2.1,
     "currency": "USD",
     "is_pence": false,
@@ -2845,7 +2845,7 @@
   },
   "LIN": {
     "pays_dividends": true,
-    "yield_pct": 1.26,
+    "yield_pct": 1.3,
     "rate": 6.3,
     "currency": "USD",
     "is_pence": false,
@@ -2863,7 +2863,7 @@
   },
   "LLY": {
     "pays_dividends": true,
-    "yield_pct": 0.51,
+    "yield_pct": 0.6,
     "rate": 6.69,
     "currency": "USD",
     "is_pence": false,
@@ -2872,7 +2872,7 @@
   },
   "LMT": {
     "pays_dividends": true,
-    "yield_pct": 2.33,
+    "yield_pct": 2.47,
     "rate": 13.8,
     "currency": "USD",
     "is_pence": false,
@@ -2881,7 +2881,7 @@
   },
   "LOW": {
     "pays_dividends": true,
-    "yield_pct": 2.19,
+    "yield_pct": 2.32,
     "rate": 4.9,
     "currency": "USD",
     "is_pence": false,
@@ -2899,7 +2899,7 @@
   },
   "LRCX": {
     "pays_dividends": true,
-    "yield_pct": 0.74,
+    "yield_pct": 0.66,
     "rate": 1.11,
     "currency": "USD",
     "is_pence": false,
@@ -2908,7 +2908,7 @@
   },
   "LUV": {
     "pays_dividends": true,
-    "yield_pct": 1.76,
+    "yield_pct": 1.75,
     "rate": 0.72,
     "currency": "USD",
     "is_pence": false,
@@ -2917,7 +2917,7 @@
   },
   "LVS": {
     "pays_dividends": true,
-    "yield_pct": 3.25,
+    "yield_pct": 3.38,
     "rate": 1.2,
     "currency": "USD",
     "is_pence": false,
@@ -2926,7 +2926,7 @@
   },
   "LYG": {
     "pays_dividends": true,
-    "yield_pct": 4.62,
+    "yield_pct": 4.75,
     "rate": 0.04,
     "currency": "USD",
     "is_pence": false,
@@ -2935,7 +2935,7 @@
   },
   "MA": {
     "pays_dividends": true,
-    "yield_pct": 0.6,
+    "yield_pct": 0.62,
     "rate": 3.48,
     "currency": "USD",
     "is_pence": false,
@@ -2944,7 +2944,7 @@
   },
   "MAR": {
     "pays_dividends": true,
-    "yield_pct": 0.69,
+    "yield_pct": 0.73,
     "rate": 2.8,
     "currency": "USD",
     "is_pence": false,
@@ -2953,7 +2953,7 @@
   },
   "MBG.DE": {
     "pays_dividends": true,
-    "yield_pct": 9.51,
+    "yield_pct": 9.61,
     "rate": 3.5,
     "currency": "EUR",
     "is_pence": false,
@@ -2962,7 +2962,7 @@
   },
   "MC.PA": {
     "pays_dividends": true,
-    "yield_pct": 3.28,
+    "yield_pct": 3.58,
     "rate": 13.0,
     "currency": "EUR",
     "is_pence": false,
@@ -2971,7 +2971,7 @@
   },
   "MCD": {
     "pays_dividends": true,
-    "yield_pct": 2.72,
+    "yield_pct": 2.76,
     "rate": 7.44,
     "currency": "USD",
     "is_pence": false,
@@ -3007,7 +3007,7 @@
   },
   "MDT": {
     "pays_dividends": true,
-    "yield_pct": 3.21,
+    "yield_pct": 3.08,
     "rate": 2.85,
     "currency": "USD",
     "is_pence": false,
@@ -3034,7 +3034,7 @@
   },
   "META": {
     "pays_dividends": true,
-    "yield_pct": 0.32,
+    "yield_pct": 0.3,
     "rate": 2.1,
     "currency": "USD",
     "is_pence": false,
@@ -3061,7 +3061,7 @@
   },
   "MKC": {
     "pays_dividends": true,
-    "yield_pct": 4.24,
+    "yield_pct": 4.34,
     "rate": 1.89,
     "currency": "USD",
     "is_pence": false,
@@ -3070,7 +3070,7 @@
   },
   "MMM": {
     "pays_dividends": true,
-    "yield_pct": 1.69,
+    "yield_pct": 1.72,
     "rate": 3.07,
     "currency": "USD",
     "is_pence": false,
@@ -3079,7 +3079,7 @@
   },
   "MPC": {
     "pays_dividends": true,
-    "yield_pct": 1.23,
+    "yield_pct": 1.25,
     "rate": 4.1,
     "currency": "USD",
     "is_pence": false,
@@ -3088,7 +3088,7 @@
   },
   "MRK": {
     "pays_dividends": true,
-    "yield_pct": 2.52,
+    "yield_pct": 2.55,
     "rate": 3.36,
     "currency": "USD",
     "is_pence": false,
@@ -3106,7 +3106,7 @@
   },
   "MRVL": {
     "pays_dividends": true,
-    "yield_pct": 0.17,
+    "yield_pct": 0.14,
     "rate": 0.0,
     "currency": "USD",
     "is_pence": false,
@@ -3115,7 +3115,7 @@
   },
   "MS": {
     "pays_dividends": true,
-    "yield_pct": 2.83,
+    "yield_pct": 2.74,
     "rate": 4.375,
     "currency": "USD",
     "is_pence": false,
@@ -3142,8 +3142,8 @@
   },
   "MU": {
     "pays_dividends": true,
-    "yield_pct": 0.08,
-    "rate": 0.565,
+    "yield_pct": 0.07,
+    "rate": 0.0,
     "currency": "USD",
     "is_pence": false,
     "asset_type": "Stock",
@@ -3160,7 +3160,7 @@
   },
   "MUFG": {
     "pays_dividends": true,
-    "yield_pct": 1.63,
+    "yield_pct": 3.2,
     "rate": 99.0,
     "currency": "USD",
     "is_pence": false,
@@ -3169,7 +3169,7 @@
   },
   "MUV2.DE": {
     "pays_dividends": true,
-    "yield_pct": 4.1,
+    "yield_pct": 4.22,
     "rate": 24.0,
     "currency": "EUR",
     "is_pence": false,
@@ -3196,7 +3196,7 @@
   },
   "NEE": {
     "pays_dividends": true,
-    "yield_pct": 3.02,
+    "yield_pct": 3.07,
     "rate": 2.436,
     "currency": "USD",
     "is_pence": false,
@@ -3205,7 +3205,7 @@
   },
   "NEM": {
     "pays_dividends": true,
-    "yield_pct": 0.97,
+    "yield_pct": 0.99,
     "rate": 1.04,
     "currency": "USD",
     "is_pence": false,
@@ -3223,7 +3223,7 @@
   },
   "NESN.SW": {
     "pays_dividends": true,
-    "yield_pct": 3.59,
+    "yield_pct": 3.64,
     "rate": 3.1,
     "currency": "CHF",
     "is_pence": false,
@@ -3268,7 +3268,7 @@
   },
   "NKE": {
     "pays_dividends": true,
-    "yield_pct": 4.81,
+    "yield_pct": 4.82,
     "rate": 1.64,
     "currency": "USD",
     "is_pence": false,
@@ -3286,7 +3286,7 @@
   },
   "NOC": {
     "pays_dividends": true,
-    "yield_pct": 1.72,
+    "yield_pct": 1.81,
     "rate": 9.56,
     "currency": "USD",
     "is_pence": false,
@@ -3295,7 +3295,7 @@
   },
   "NOVN.SW": {
     "pays_dividends": true,
-    "yield_pct": 2.79,
+    "yield_pct": 2.85,
     "rate": 4.666,
     "currency": "CHF",
     "is_pence": false,
@@ -3313,7 +3313,7 @@
   },
   "NSC": {
     "pays_dividends": true,
-    "yield_pct": 1.68,
+    "yield_pct": 1.72,
     "rate": 5.4,
     "currency": "USD",
     "is_pence": false,
@@ -3322,7 +3322,7 @@
   },
   "NSRGY": {
     "pays_dividends": true,
-    "yield_pct": 3.95,
+    "yield_pct": 4.04,
     "rate": 3.1,
     "currency": "USD",
     "is_pence": false,
@@ -3331,7 +3331,7 @@
   },
   "NTES": {
     "pays_dividends": true,
-    "yield_pct": 2.75,
+    "yield_pct": 2.78,
     "rate": 3.972,
     "currency": "USD",
     "is_pence": false,
@@ -3358,7 +3358,7 @@
   },
   "NVDA": {
     "pays_dividends": true,
-    "yield_pct": 0.8,
+    "yield_pct": 0.73,
     "rate": 0.52,
     "currency": "USD",
     "is_pence": false,
@@ -3367,7 +3367,7 @@
   },
   "NVO": {
     "pays_dividends": true,
-    "yield_pct": 4.43,
+    "yield_pct": 4.47,
     "rate": 11.7,
     "currency": "USD",
     "is_pence": false,
@@ -3376,7 +3376,7 @@
   },
   "NVS": {
     "pays_dividends": true,
-    "yield_pct": 3.12,
+    "yield_pct": 3.17,
     "rate": 4.666,
     "currency": "USD",
     "is_pence": false,
@@ -3412,7 +3412,7 @@
   },
   "OR.PA": {
     "pays_dividends": true,
-    "yield_pct": 1.55,
+    "yield_pct": 1.61,
     "rate": 7.2,
     "currency": "EUR",
     "is_pence": false,
@@ -3421,7 +3421,7 @@
   },
   "ORCL": {
     "pays_dividends": true,
-    "yield_pct": 2.07,
+    "yield_pct": 1.67,
     "rate": 2.0,
     "currency": "USD",
     "is_pence": false,
@@ -3430,7 +3430,7 @@
   },
   "OXY": {
     "pays_dividends": true,
-    "yield_pct": 2.13,
+    "yield_pct": 2.27,
     "rate": 1.04,
     "currency": "USD",
     "is_pence": false,
@@ -3439,7 +3439,7 @@
   },
   "PAAS": {
     "pays_dividends": true,
-    "yield_pct": 2.14,
+    "yield_pct": 2.19,
     "rate": 0.684,
     "currency": "USD",
     "is_pence": false,
@@ -3529,7 +3529,7 @@
   },
   "PEP": {
     "pays_dividends": true,
-    "yield_pct": 4.41,
+    "yield_pct": 4.34,
     "rate": 5.805,
     "currency": "USD",
     "is_pence": false,
@@ -3538,7 +3538,7 @@
   },
   "PFE": {
     "pays_dividends": true,
-    "yield_pct": 6.13,
+    "yield_pct": 6.61,
     "rate": 2.15,
     "currency": "USD",
     "is_pence": false,
@@ -3556,7 +3556,7 @@
   },
   "PG": {
     "pays_dividends": true,
-    "yield_pct": 2.51,
+    "yield_pct": 2.53,
     "rate": 4.291,
     "currency": "USD",
     "is_pence": false,
@@ -3565,7 +3565,7 @@
   },
   "PHIA.AS": {
     "pays_dividends": true,
-    "yield_pct": 3.27,
+    "yield_pct": 3.23,
     "rate": 0.0,
     "currency": "EUR",
     "is_pence": false,
@@ -3583,7 +3583,7 @@
   },
   "PLD": {
     "pays_dividends": true,
-    "yield_pct": 3.44,
+    "yield_pct": 3.32,
     "rate": 4.22,
     "currency": "USD",
     "is_pence": false,
@@ -3628,7 +3628,7 @@
   },
   "PRX.AS": {
     "pays_dividends": true,
-    "yield_pct": 0.89,
+    "yield_pct": 0.87,
     "rate": 0.323,
     "currency": "EUR",
     "is_pence": false,
@@ -3655,7 +3655,7 @@
   },
   "PSX": {
     "pays_dividends": true,
-    "yield_pct": 2.16,
+    "yield_pct": 2.2,
     "rate": 5.01,
     "currency": "USD",
     "is_pence": false,
@@ -3691,7 +3691,7 @@
   },
   "QCOM": {
     "pays_dividends": true,
-    "yield_pct": 2.42,
+    "yield_pct": 2.19,
     "rate": 3.62,
     "currency": "USD",
     "is_pence": false,
@@ -3736,7 +3736,7 @@
   },
   "RACE.MI": {
     "pays_dividends": true,
-    "yield_pct": 0.95,
+    "yield_pct": 0.99,
     "rate": 3.615,
     "currency": "EUR",
     "is_pence": false,
@@ -3745,7 +3745,7 @@
   },
   "RCL": {
     "pays_dividends": true,
-    "yield_pct": 1.84,
+    "yield_pct": 1.95,
     "rate": 5.5,
     "currency": "USD",
     "is_pence": false,
@@ -3763,7 +3763,7 @@
   },
   "REGN": {
     "pays_dividends": true,
-    "yield_pct": 0.36,
+    "yield_pct": 0.37,
     "rate": 3.7,
     "currency": "USD",
     "is_pence": false,
@@ -3772,7 +3772,7 @@
   },
   "RELX": {
     "pays_dividends": true,
-    "yield_pct": 2.16,
+    "yield_pct": 2.22,
     "rate": 0.689,
     "currency": "USD",
     "is_pence": false,
@@ -3790,7 +3790,7 @@
   },
   "REP.MC": {
     "pays_dividends": true,
-    "yield_pct": 3.82,
+    "yield_pct": 4.11,
     "rate": 1.081,
     "currency": "EUR",
     "is_pence": false,
@@ -3826,7 +3826,7 @@
   },
   "RIO": {
     "pays_dividends": true,
-    "yield_pct": 5.94,
+    "yield_pct": 6.06,
     "rate": 4.65,
     "currency": "USD",
     "is_pence": false,
@@ -3844,7 +3844,7 @@
   },
   "RMS.PA": {
     "pays_dividends": true,
-    "yield_pct": 1.44,
+    "yield_pct": 1.55,
     "rate": 13.0,
     "currency": "EUR",
     "is_pence": false,
@@ -3889,7 +3889,7 @@
   },
   "ROST": {
     "pays_dividends": true,
-    "yield_pct": 0.94,
+    "yield_pct": 0.9,
     "rate": 1.74,
     "currency": "USD",
     "is_pence": false,
@@ -3925,7 +3925,7 @@
   },
   "RTX": {
     "pays_dividends": true,
-    "yield_pct": 1.43,
+    "yield_pct": 1.49,
     "rate": 2.82,
     "currency": "USD",
     "is_pence": false,
@@ -3952,7 +3952,7 @@
   },
   "SAF.PA": {
     "pays_dividends": true,
-    "yield_pct": 1.06,
+    "yield_pct": 1.08,
     "rate": 3.35,
     "currency": "EUR",
     "is_pence": false,
@@ -3961,7 +3961,7 @@
   },
   "SAN.MC": {
     "pays_dividends": true,
-    "yield_pct": 2.41,
+    "yield_pct": 2.48,
     "rate": 0.252,
     "currency": "EUR",
     "is_pence": false,
@@ -3970,7 +3970,7 @@
   },
   "SAN.PA": {
     "pays_dividends": true,
-    "yield_pct": 4.17,
+    "yield_pct": 4.27,
     "rate": 0.0,
     "currency": "EUR",
     "is_pence": false,
@@ -3979,7 +3979,7 @@
   },
   "SAP": {
     "pays_dividends": true,
-    "yield_pct": 1.47,
+    "yield_pct": 1.49,
     "rate": 2.5,
     "currency": "USD",
     "is_pence": false,
@@ -3988,7 +3988,7 @@
   },
   "SBAC": {
     "pays_dividends": true,
-    "yield_pct": 2.78,
+    "yield_pct": 2.72,
     "rate": 4.86,
     "currency": "USD",
     "is_pence": false,
@@ -3997,7 +3997,7 @@
   },
   "SBUX": {
     "pays_dividends": true,
-    "yield_pct": 2.42,
+    "yield_pct": 2.45,
     "rate": 2.49,
     "currency": "USD",
     "is_pence": false,
@@ -4078,7 +4078,7 @@
   },
   "SHEL": {
     "pays_dividends": true,
-    "yield_pct": 3.19,
+    "yield_pct": 3.38,
     "rate": 1.544,
     "currency": "USD",
     "is_pence": false,
@@ -4105,7 +4105,7 @@
   },
   "SIE.DE": {
     "pays_dividends": true,
-    "yield_pct": 2.02,
+    "yield_pct": 2.16,
     "rate": 5.5,
     "currency": "EUR",
     "is_pence": false,
@@ -4150,7 +4150,7 @@
   },
   "SLB": {
     "pays_dividends": true,
-    "yield_pct": 2.53,
+    "yield_pct": 2.72,
     "rate": 1.17,
     "currency": "USD",
     "is_pence": false,
@@ -4204,7 +4204,7 @@
   },
   "SO": {
     "pays_dividends": true,
-    "yield_pct": 3.24,
+    "yield_pct": 3.32,
     "rate": 3.0,
     "currency": "USD",
     "is_pence": false,
@@ -4222,7 +4222,7 @@
   },
   "SONY": {
     "pays_dividends": true,
-    "yield_pct": 0.74,
+    "yield_pct": 0.75,
     "rate": 30.0,
     "currency": "USD",
     "is_pence": false,
@@ -4276,7 +4276,7 @@
   },
   "SPGI": {
     "pays_dividends": true,
-    "yield_pct": 0.84,
+    "yield_pct": 0.85,
     "rate": 3.87,
     "currency": "USD",
     "is_pence": false,
@@ -4366,7 +4366,7 @@
   },
   "SRE": {
     "pays_dividends": true,
-    "yield_pct": 3.33,
+    "yield_pct": 3.34,
     "rate": 2.608,
     "currency": "USD",
     "is_pence": false,
@@ -4456,7 +4456,7 @@
   },
   "SYK": {
     "pays_dividends": true,
-    "yield_pct": 1.25,
+    "yield_pct": 1.27,
     "rate": 3.52,
     "currency": "USD",
     "is_pence": false,
@@ -4465,7 +4465,7 @@
   },
   "T": {
     "pays_dividends": true,
-    "yield_pct": 4.94,
+    "yield_pct": 4.88,
     "rate": 1.11,
     "currency": "USD",
     "is_pence": false,
@@ -4501,7 +4501,7 @@
   },
   "TCEHY": {
     "pays_dividends": true,
-    "yield_pct": 1.53,
+    "yield_pct": 1.55,
     "rate": 4.763,
     "currency": "USD",
     "is_pence": false,
@@ -4510,7 +4510,7 @@
   },
   "TD": {
     "pays_dividends": true,
-    "yield_pct": 2.93,
+    "yield_pct": 2.99,
     "rate": 4.4,
     "currency": "USD",
     "is_pence": false,
@@ -4528,7 +4528,7 @@
   },
   "TEF.MC": {
     "pays_dividends": true,
-    "yield_pct": 4.39,
+    "yield_pct": 4.12,
     "rate": 0.15,
     "currency": "EUR",
     "is_pence": false,
@@ -4537,7 +4537,7 @@
   },
   "TGT": {
     "pays_dividends": true,
-    "yield_pct": 2.81,
+    "yield_pct": 2.84,
     "rate": 4.58,
     "currency": "USD",
     "is_pence": false,
@@ -4582,7 +4582,7 @@
   },
   "TJX": {
     "pays_dividends": true,
-    "yield_pct": 1.44,
+    "yield_pct": 1.38,
     "rate": 1.865,
     "currency": "USD",
     "is_pence": false,
@@ -4600,7 +4600,7 @@
   },
   "TM": {
     "pays_dividends": true,
-    "yield_pct": 3.03,
+    "yield_pct": 3.09,
     "rate": 100.0,
     "currency": "USD",
     "is_pence": false,
@@ -4609,7 +4609,7 @@
   },
   "TME": {
     "pays_dividends": true,
-    "yield_pct": 2.33,
+    "yield_pct": 2.32,
     "rate": 1.679,
     "currency": "USD",
     "is_pence": false,
@@ -4654,7 +4654,7 @@
   },
   "TSM": {
     "pays_dividends": true,
-    "yield_pct": 1.24,
+    "yield_pct": 1.13,
     "rate": 28.0,
     "currency": "USD",
     "is_pence": false,
@@ -4663,7 +4663,7 @@
   },
   "TTE.PA": {
     "pays_dividends": true,
-    "yield_pct": 4.45,
+    "yield_pct": 4.78,
     "rate": 4.066,
     "currency": "EUR",
     "is_pence": false,
@@ -4690,7 +4690,7 @@
   },
   "TXN": {
     "pays_dividends": true,
-    "yield_pct": 2.25,
+    "yield_pct": 2.09,
     "rate": 5.68,
     "currency": "USD",
     "is_pence": false,
@@ -4708,7 +4708,7 @@
   },
   "UBSG.SW": {
     "pays_dividends": true,
-    "yield_pct": 2.29,
+    "yield_pct": 2.32,
     "rate": 1.1,
     "currency": "CHF",
     "is_pence": false,
@@ -4717,7 +4717,7 @@
   },
   "UCG.MI": {
     "pays_dividends": true,
-    "yield_pct": 7.43,
+    "yield_pct": 7.67,
     "rate": 4.724,
     "currency": "EUR",
     "is_pence": false,
@@ -4735,7 +4735,7 @@
   },
   "UL": {
     "pays_dividends": true,
-    "yield_pct": 3.2,
+    "yield_pct": 3.26,
     "rate": 1.886,
     "currency": "USD",
     "is_pence": false,
@@ -4753,7 +4753,7 @@
   },
   "UNH": {
     "pays_dividends": true,
-    "yield_pct": 2.68,
+    "yield_pct": 2.66,
     "rate": 9.06,
     "currency": "USD",
     "is_pence": false,
@@ -4762,7 +4762,7 @@
   },
   "UNP": {
     "pays_dividends": true,
-    "yield_pct": 2.0,
+    "yield_pct": 2.04,
     "rate": 5.56,
     "currency": "USD",
     "is_pence": false,
@@ -4825,7 +4825,7 @@
   },
   "V": {
     "pays_dividends": true,
-    "yield_pct": 0.72,
+    "yield_pct": 0.74,
     "rate": 2.79,
     "currency": "USD",
     "is_pence": false,
@@ -4834,7 +4834,7 @@
   },
   "VALE": {
     "pays_dividends": true,
-    "yield_pct": 8.48,
+    "yield_pct": 8.69,
     "rate": 5.613,
     "currency": "USD",
     "is_pence": false,
@@ -4996,7 +4996,7 @@
   },
   "VLO": {
     "pays_dividends": true,
-    "yield_pct": 1.39,
+    "yield_pct": 1.38,
     "rate": 4.73,
     "currency": "USD",
     "is_pence": false,
@@ -5050,7 +5050,7 @@
   },
   "VOD": {
     "pays_dividends": true,
-    "yield_pct": 3.71,
+    "yield_pct": 3.36,
     "rate": 0.047,
     "currency": "USD",
     "is_pence": false,
@@ -5068,7 +5068,7 @@
   },
   "VOW3.DE": {
     "pays_dividends": true,
-    "yield_pct": 8.14,
+    "yield_pct": 8.15,
     "rate": 5.26,
     "currency": "EUR",
     "is_pence": false,
@@ -5185,7 +5185,7 @@
   },
   "VZ": {
     "pays_dividends": true,
-    "yield_pct": 5.89,
+    "yield_pct": 5.84,
     "rate": 2.813,
     "currency": "USD",
     "is_pence": false,
@@ -5239,7 +5239,7 @@
   },
   "WIT": {
     "pays_dividends": true,
-    "yield_pct": 4.0,
+    "yield_pct": 4.19,
     "rate": 8.0,
     "currency": "USD",
     "is_pence": false,
@@ -5248,7 +5248,7 @@
   },
   "WMT": {
     "pays_dividends": true,
-    "yield_pct": 0.79,
+    "yield_pct": 0.82,
     "rate": 0.978,
     "currency": "USD",
     "is_pence": false,
@@ -5257,7 +5257,7 @@
   },
   "WPM": {
     "pays_dividends": true,
-    "yield_pct": 0.59,
+    "yield_pct": 0.58,
     "rate": 0.75,
     "currency": "USD",
     "is_pence": false,
@@ -5266,7 +5266,7 @@
   },
   "WY": {
     "pays_dividends": true,
-    "yield_pct": 4.21,
+    "yield_pct": 4.39,
     "rate": 0.84,
     "currency": "USD",
     "is_pence": false,
@@ -5275,7 +5275,7 @@
   },
   "WYNN": {
     "pays_dividends": true,
-    "yield_pct": 1.2,
+    "yield_pct": 1.22,
     "rate": 1.0,
     "currency": "USD",
     "is_pence": false,
@@ -5302,7 +5302,7 @@
   },
   "XEL": {
     "pays_dividends": true,
-    "yield_pct": 3.04,
+    "yield_pct": 3.06,
     "rate": 2.348,
     "currency": "USD",
     "is_pence": false,
@@ -5419,7 +5419,7 @@
   },
   "XOM": {
     "pays_dividends": true,
-    "yield_pct": 2.66,
+    "yield_pct": 2.85,
     "rate": 4.12,
     "currency": "USD",
     "is_pence": false,
@@ -5473,7 +5473,7 @@
   },
   "YUMC": {
     "pays_dividends": true,
-    "yield_pct": 2.24,
+    "yield_pct": 2.25,
     "rate": 1.11,
     "currency": "USD",
     "is_pence": false,
@@ -5509,7 +5509,7 @@
   },
   "ZTO": {
     "pays_dividends": true,
-    "yield_pct": 1.86,
+    "yield_pct": 1.91,
     "rate": 2.69,
     "currency": "USD",
     "is_pence": false,
@@ -5518,7 +5518,7 @@
   },
   "ZTS": {
     "pays_dividends": true,
-    "yield_pct": 2.59,
+    "yield_pct": 2.8,
     "rate": 2.09,
     "currency": "USD",
     "is_pence": false,
@@ -5527,7 +5527,7 @@
   },
   "ZURN.SW": {
     "pays_dividends": true,
-    "yield_pct": 4.52,
+    "yield_pct": 4.46,
     "rate": 37.833,
     "currency": "CHF",
     "is_pence": false,
