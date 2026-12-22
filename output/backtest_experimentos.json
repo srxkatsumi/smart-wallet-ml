@@ -3,157 +3,157 @@
     "ICGA.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.00958,
-        "mae_model": 0.009323,
+        "mae_naive": 0.009608,
+        "mae_model": 0.009401,
         "mse_naive": 0.000176,
-        "mse_model": 0.000166,
-        "r2": 0.0591
+        "mse_model": 0.000167,
+        "r2": 0.0537
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.013964,
-        "mae_model": 0.013187,
-        "mse_naive": 0.000357,
-        "mse_model": 0.000309,
-        "r2": 0.1357
+        "mae_naive": 0.014028,
+        "mae_model": 0.013487,
+        "mse_naive": 0.000358,
+        "mse_model": 0.000332,
+        "r2": 0.0739
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.017555,
-        "mae_model": 0.017253,
-        "mse_naive": 0.000512,
-        "mse_model": 0.000466,
-        "r2": 0.0897
+        "mae_naive": 0.017659,
+        "mae_model": 0.017454,
+        "mse_naive": 0.000515,
+        "mse_model": 0.000482,
+        "r2": 0.0639
       }
     },
     "PPFB.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.012413,
-        "mae_model": 0.012805,
-        "mse_naive": 0.000276,
-        "mse_model": 0.000296,
-        "r2": -0.072
+        "mae_naive": 0.01196,
+        "mae_model": 0.012093,
+        "mse_naive": 0.000256,
+        "mse_model": 0.000274,
+        "r2": -0.0677
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.015213,
-        "mae_model": 0.015792,
-        "mse_naive": 0.000454,
-        "mse_model": 0.000465,
-        "r2": -0.0234
+        "mae_naive": 0.014941,
+        "mae_model": 0.015634,
+        "mse_naive": 0.000442,
+        "mse_model": 0.00048,
+        "r2": -0.0842
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.01988,
-        "mae_model": 0.020407,
-        "mse_naive": 0.000641,
-        "mse_model": 0.000711,
-        "r2": -0.1095
+        "mae_naive": 0.019282,
+        "mae_model": 0.020531,
+        "mse_naive": 0.00062,
+        "mse_model": 0.000712,
+        "r2": -0.1485
       }
     },
     "EXUS.MI": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007523,
-        "mae_model": 0.008055,
+        "mae_naive": 0.007545,
+        "mae_model": 0.0079,
         "mse_naive": 8.5e-05,
-        "mse_model": 0.000107,
-        "r2": -0.2552
+        "mse_model": 0.000101,
+        "r2": -0.1919
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.009949,
-        "mae_model": 0.010497,
-        "mse_naive": 0.000166,
+        "mae_naive": 0.010149,
+        "mae_model": 0.010447,
+        "mse_naive": 0.00017,
         "mse_model": 0.000187,
-        "r2": -0.1276
+        "r2": -0.1017
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.011355,
-        "mae_model": 0.012212,
-        "mse_naive": 0.000229,
-        "mse_model": 0.000256,
-        "r2": -0.1208
+        "mae_naive": 0.01182,
+        "mae_model": 0.012701,
+        "mse_naive": 0.000247,
+        "mse_model": 0.000269,
+        "r2": -0.0918
       }
     },
     "LYP6.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007309,
-        "mae_model": 0.007581,
+        "mae_naive": 0.007385,
+        "mae_model": 0.007529,
         "mse_naive": 8.2e-05,
-        "mse_model": 9.2e-05,
-        "r2": -0.1205
+        "mse_model": 8.8e-05,
+        "r2": -0.0759
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.010048,
-        "mae_model": 0.009816,
-        "mse_naive": 0.000158,
-        "mse_model": 0.000155,
-        "r2": 0.0204
+        "mae_naive": 0.010259,
+        "mae_model": 0.009973,
+        "mse_naive": 0.000162,
+        "mse_model": 0.000158,
+        "r2": 0.0269
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.011299,
-        "mae_model": 0.011903,
-        "mse_naive": 0.000206,
-        "mse_model": 0.000222,
-        "r2": -0.0807
+        "mae_naive": 0.011752,
+        "mae_model": 0.01242,
+        "mse_naive": 0.00022,
+        "mse_model": 0.000237,
+        "r2": -0.079
       }
     },
     "IS3N.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.015594,
-        "mae_model": 0.016437,
-        "mse_naive": 0.000419,
-        "mse_model": 0.000488,
-        "r2": -0.1651
+        "mae_naive": 0.015414,
+        "mae_model": 0.016534,
+        "mse_naive": 0.000417,
+        "mse_model": 0.000483,
+        "r2": -0.1584
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.020526,
-        "mae_model": 0.023342,
+        "mae_naive": 0.020472,
+        "mae_model": 0.02347,
         "mse_naive": 0.000708,
-        "mse_model": 0.000885,
-        "r2": -0.2493
+        "mse_model": 0.000922,
+        "r2": -0.3023
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.024938,
-        "mae_model": 0.027798,
-        "mse_naive": 0.000955,
-        "mse_model": 0.001189,
-        "r2": -0.2451
+        "mae_naive": 0.025282,
+        "mae_model": 0.028552,
+        "mse_naive": 0.000972,
+        "mse_model": 0.001262,
+        "r2": -0.2985
       }
     },
     "EUNN.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.01011,
-        "mae_model": 0.010132,
+        "mae_naive": 0.010059,
+        "mae_model": 0.010247,
         "mse_naive": 0.000179,
-        "mse_model": 0.000177,
-        "r2": 0.0155
+        "mse_model": 0.000183,
+        "r2": -0.0204
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.014536,
-        "mae_model": 0.015452,
-        "mse_naive": 0.00033,
-        "mse_model": 0.000362,
-        "r2": -0.0963
+        "mae_naive": 0.014564,
+        "mae_model": 0.015971,
+        "mse_naive": 0.000331,
+        "mse_model": 0.000381,
+        "r2": -0.1528
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.017432,
-        "mae_model": 0.018896,
-        "mse_naive": 0.000463,
-        "mse_model": 0.000534,
-        "r2": -0.1531
+        "mae_naive": 0.018149,
+        "mae_model": 0.020055,
+        "mse_naive": 0.000499,
+        "mse_model": 0.00061,
+        "r2": -0.2232
       }
     }
   }
