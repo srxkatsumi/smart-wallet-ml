@@ -5,15 +5,6 @@ const MAOMAO_DATA = {
   "portfolio": {
     "mood_history": [
       {
-        "date": "2026-11-04",
-        "mood": {
-          "CALM": 0.0,
-          "FEARFUL": 0.708085297112391,
-          "EUPHORIC": 0.3348966307664805,
-          "CONFUSED": 0.0
-        }
-      },
-      {
         "date": "2026-11-05",
         "mood": {
           "CALM": 0.0,
@@ -273,6 +264,15 @@ const MAOMAO_DATA = {
           "EUPHORIC": 0.31702240866332027,
           "CONFUSED": 0.2480494776538493
         }
+      },
+      {
+        "date": "2026-12-22",
+        "mood": {
+          "CALM": 0.1227117692526878,
+          "FEARFUL": 0.1796941997916806,
+          "EUPHORIC": 0.3827974733626647,
+          "CONFUSED": 0.3569038982840363
+        }
       }
     ],
     "learned": {
@@ -302,15 +302,6 @@ const MAOMAO_DATA = {
   },
   "market": {
     "mood_history": [
-      {
-        "date": "2026-11-06",
-        "mood": {
-          "CALM": 0.20537067595698338,
-          "FEARFUL": 0.5005202111902353,
-          "EUPHORIC": 0.0,
-          "CONFUSED": 0.34961054516462703
-        }
-      },
       {
         "date": "2026-11-09",
         "mood": {
@@ -570,6 +561,15 @@ const MAOMAO_DATA = {
           "FEARFUL": 0.0,
           "EUPHORIC": 0.32896451269574106,
           "CONFUSED": 0.2574106598194166
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "mood": {
+          "CALM": 0.0,
+          "FEARFUL": 0.04829573112443868,
+          "EUPHORIC": 0.3727961571038545,
+          "CONFUSED": 0.32598865271171534
         }
       }
     ],
