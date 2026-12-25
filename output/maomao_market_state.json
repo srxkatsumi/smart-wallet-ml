@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-12-23",
+  "last_processed_date": "2026-12-24",
   "learned": {
     "FEARFUL": {
       "RET_UP": -0.001143286684986706,
@@ -39,10 +39,24 @@
         "DISAGREEMENT": 0.5954692556634305,
         "CALM_STREAK": 0.5
       }
+    },
+    {
+      "date": "2026-12-24",
+      "pool": "EUPHORIC",
+      "eligibility": {
+        "RET_UP": 0.35416067512761273,
+        "RET_DOWN": 0.0,
+        "VOL_SPIKE": 0.33999999999999997,
+        "VIX_SPIKE": 0.0,
+        "STREAK_UP": 1.0,
+        "STREAK_DOWN": 0.0,
+        "ANOMALY": 0.0,
+        "DISAGREEMENT": 0.6193771626297577,
+        "CALM_STREAK": 0.6
+      }
     }
   ],
   "recent_alertas": [
-    false,
     true,
     false,
     false,
@@ -51,6 +65,7 @@
     false,
     false,
     true,
+    false,
     false,
     false,
     false,
@@ -59,15 +74,6 @@
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-11-10",
-      "mood": {
-        "CALM": 0.3598091632138393,
-        "FEARFUL": 0.27444691587269676,
-        "EUPHORIC": 0.0,
-        "CONFUSED": 0.2480494776538493
-      }
-    },
     {
       "date": "2026-11-11",
       "mood": {
@@ -327,6 +333,15 @@
         "FEARFUL": 0.0466328196077002,
         "EUPHORIC": 0.5079774328978962,
         "CONFUSED": 0.33341606533224616
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "mood": {
+        "CALM": 0.10791150943921407,
+        "FEARFUL": 0.05826725814409372,
+        "EUPHORIC": 0.5190218338982221,
+        "CONFUSED": 0.3452140341355209
       }
     }
   ]
