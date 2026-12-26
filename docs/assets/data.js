@@ -31,9 +31,9 @@ const SITE_DATA = {
   },
   "tendencia": {
     "estado": "ok",
-    "n": 150,
-    "acc_recente": 0.4933,
-    "delta_vs_periodo_anterior": -0.0067
+    "n": 144,
+    "acc_recente": 0.5,
+    "delta_vs_periodo_anterior": 0.0278
   },
   "favoritos": {
     "EUNN.DE": {
@@ -23632,7 +23632,7 @@ const SITE_DATA = {
     }
   },
   "anomalia": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "alerta": false,
     "market": {
       "vix_hoje": 14.82,
