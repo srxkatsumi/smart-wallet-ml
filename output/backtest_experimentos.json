@@ -3,157 +3,157 @@
     "ICGA.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.009571,
-        "mae_model": 0.009485,
+        "mae_naive": 0.009519,
+        "mae_model": 0.009444,
         "mse_naive": 0.000176,
         "mse_model": 0.000167,
-        "r2": 0.0486
+        "r2": 0.049
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.014067,
-        "mae_model": 0.013549,
-        "mse_naive": 0.00036,
-        "mse_model": 0.000322,
-        "r2": 0.1057
+        "mae_naive": 0.013967,
+        "mae_model": 0.013395,
+        "mse_naive": 0.000359,
+        "mse_model": 0.00032,
+        "r2": 0.1079
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.017804,
-        "mae_model": 0.018692,
+        "mae_naive": 0.017814,
+        "mae_model": 0.018704,
         "mse_naive": 0.00052,
         "mse_model": 0.000534,
-        "r2": -0.0263
+        "r2": -0.0265
       }
     },
     "PPFB.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.011867,
-        "mae_model": 0.011732,
-        "mse_naive": 0.000256,
-        "mse_model": 0.000265,
-        "r2": -0.0357
+        "mae_naive": 0.011759,
+        "mae_model": 0.011648,
+        "mse_naive": 0.000254,
+        "mse_model": 0.000264,
+        "r2": -0.0375
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.014529,
-        "mae_model": 0.015929,
-        "mse_naive": 0.000435,
-        "mse_model": 0.000486,
-        "r2": -0.1156
+        "mae_naive": 0.014468,
+        "mae_model": 0.015824,
+        "mse_naive": 0.000434,
+        "mse_model": 0.000484,
+        "r2": -0.1135
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.019276,
-        "mae_model": 0.019324,
-        "mse_naive": 0.000615,
-        "mse_model": 0.000636,
-        "r2": -0.0342
+        "mae_naive": 0.019029,
+        "mae_model": 0.019122,
+        "mse_naive": 0.000608,
+        "mse_model": 0.000631,
+        "r2": -0.0381
       }
     },
     "EXUS.MI": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.00786,
-        "mae_model": 0.008042,
+        "mae_naive": 0.007781,
+        "mae_model": 0.007929,
         "mse_naive": 8.8e-05,
-        "mse_model": 9.8e-05,
-        "r2": -0.1032
+        "mse_model": 9.6e-05,
+        "r2": -0.0979
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.010716,
-        "mae_model": 0.011036,
+        "mae_naive": 0.010746,
+        "mae_model": 0.01104,
         "mse_naive": 0.000183,
-        "mse_model": 0.0002,
-        "r2": -0.095
+        "mse_model": 0.000201,
+        "r2": -0.0948
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.012661,
-        "mae_model": 0.013242,
-        "mse_naive": 0.000275,
-        "mse_model": 0.000295,
-        "r2": -0.0724
+        "mae_naive": 0.012843,
+        "mae_model": 0.013363,
+        "mse_naive": 0.000279,
+        "mse_model": 0.000298,
+        "r2": -0.066
       }
     },
     "LYP6.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007687,
-        "mae_model": 0.007638,
-        "mse_naive": 8.7e-05,
-        "mse_model": 8.8e-05,
-        "r2": -0.0129
+        "mae_naive": 0.007492,
+        "mae_model": 0.00734,
+        "mse_naive": 8.4e-05,
+        "mse_model": 8.2e-05,
+        "r2": 0.025
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.01088,
-        "mae_model": 0.01085,
-        "mse_naive": 0.000179,
-        "mse_model": 0.000175,
-        "r2": 0.022
+        "mae_naive": 0.01072,
+        "mae_model": 0.010641,
+        "mse_naive": 0.000175,
+        "mse_model": 0.000169,
+        "r2": 0.0325
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.01273,
-        "mae_model": 0.013025,
-        "mse_naive": 0.000255,
-        "mse_model": 0.000253,
-        "r2": 0.007
+        "mae_naive": 0.012707,
+        "mae_model": 0.012997,
+        "mse_naive": 0.000254,
+        "mse_model": 0.000252,
+        "r2": 0.0079
       }
     },
     "IS3N.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.015441,
-        "mae_model": 0.017285,
-        "mse_naive": 0.000419,
-        "mse_model": 0.000539,
-        "r2": -0.2878
+        "mae_naive": 0.015592,
+        "mae_model": 0.01747,
+        "mse_naive": 0.000421,
+        "mse_model": 0.000541,
+        "r2": -0.2871
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.020867,
-        "mae_model": 0.024135,
-        "mse_naive": 0.000714,
+        "mae_naive": 0.020974,
+        "mae_model": 0.024178,
+        "mse_naive": 0.000715,
         "mse_model": 0.000903,
-        "r2": -0.265
+        "r2": -0.263
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.02519,
-        "mae_model": 0.027788,
-        "mse_naive": 0.000961,
-        "mse_model": 0.001229,
-        "r2": -0.2787
+        "mae_naive": 0.025361,
+        "mae_model": 0.027959,
+        "mse_naive": 0.000964,
+        "mse_model": 0.001231,
+        "r2": -0.2766
       }
     },
     "EUNN.DE": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.009832,
-        "mae_model": 0.010195,
-        "mse_naive": 0.000176,
-        "mse_model": 0.000187,
-        "r2": -0.059
+        "mae_naive": 0.009987,
+        "mae_model": 0.010358,
+        "mse_naive": 0.000178,
+        "mse_model": 0.000188,
+        "r2": -0.0573
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.014319,
-        "mae_model": 0.015324,
-        "mse_naive": 0.00033,
-        "mse_model": 0.000374,
-        "r2": -0.1336
+        "mae_naive": 0.01425,
+        "mae_model": 0.015305,
+        "mse_naive": 0.000328,
+        "mse_model": 0.000373,
+        "r2": -0.1387
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.018103,
-        "mae_model": 0.020295,
-        "mse_naive": 0.000501,
+        "mae_naive": 0.018032,
+        "mae_model": 0.020301,
+        "mse_naive": 0.000499,
         "mse_model": 0.000613,
-        "r2": -0.2237
+        "r2": -0.2289
       }
     }
   }
