@@ -5,15 +5,6 @@ const MAOMAO_DATA = {
   "portfolio": {
     "mood_history": [
       {
-        "date": "2026-11-11",
-        "mood": {
-          "CALM": 0.0,
-          "FEARFUL": 0.31852077690277086,
-          "EUPHORIC": 0.0,
-          "CONFUSED": 0.2775263502976838
-        }
-      },
-      {
         "date": "2026-11-12",
         "mood": {
           "CALM": 0.0,
@@ -273,6 +264,15 @@ const MAOMAO_DATA = {
           "EUPHORIC": 0.4789853254853717,
           "CONFUSED": 0.3627074675780511
         }
+      },
+      {
+        "date": "2026-12-30",
+        "mood": {
+          "CALM": 0.17000000307458762,
+          "FEARFUL": 0.4660402984777151,
+          "EUPHORIC": 0.47124276727156705,
+          "CONFUSED": 0.20377375936011305
+        }
       }
     ],
     "learned": {
@@ -302,15 +302,6 @@ const MAOMAO_DATA = {
   },
   "market": {
     "mood_history": [
-      {
-        "date": "2026-11-13",
-        "mood": {
-          "CALM": 0.38421900860357633,
-          "FEARFUL": 0.2913126124515909,
-          "EUPHORIC": 0.0,
-          "CONFUSED": 0.28213481266963414
-        }
-      },
       {
         "date": "2026-11-16",
         "mood": {
@@ -571,6 +562,15 @@ const MAOMAO_DATA = {
           "EUPHORIC": 0.0,
           "CONFUSED": 0.31251782196482775
         }
+      },
+      {
+        "date": "2026-12-30",
+        "mood": {
+          "CALM": 0.06656807650226257,
+          "FEARFUL": 0.5827829453479101,
+          "EUPHORIC": 0.0,
+          "CONFUSED": 0.3569038982840363
+        }
       }
     ],
     "learned": {
@@ -586,15 +586,15 @@ const MAOMAO_DATA = {
         "CALM_STREAK": 0.03103008811906513
       },
       "EUPHORIC": {
-        "RET_UP": 0.001786871243325616,
+        "RET_UP": -0.0012145556868190335,
         "RET_DOWN": 0.0,
-        "VOL_SPIKE": 0.0009751465905196145,
+        "VOL_SPIKE": -0.0019062720082039025,
         "VIX_SPIKE": -0.0002220532387960143,
-        "STREAK_UP": -0.002680829455614662,
+        "STREAK_UP": -0.011155590040095595,
         "STREAK_DOWN": 0.0,
         "ANOMALY": 0.0,
-        "DISAGREEMENT": -0.001116684974233061,
-        "CALM_STREAK": -0.003776808720197186
+        "DISAGREEMENT": -0.006365758139015369,
+        "CALM_STREAK": -0.008861665070885746
       }
     }
   }

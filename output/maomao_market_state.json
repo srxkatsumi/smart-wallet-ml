@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-12-29",
+  "last_processed_date": "2026-12-30",
   "learned": {
     "FEARFUL": {
       "RET_UP": -0.001143286684986706,
@@ -13,41 +13,41 @@
       "CALM_STREAK": 0.03103008811906513
     },
     "EUPHORIC": {
-      "RET_UP": 0.001786871243325616,
+      "RET_UP": -0.0012145556868190335,
       "RET_DOWN": 0.0,
-      "VOL_SPIKE": 0.0009751465905196145,
+      "VOL_SPIKE": -0.0019062720082039025,
       "VIX_SPIKE": -0.0002220532387960143,
-      "STREAK_UP": -0.002680829455614662,
+      "STREAK_UP": -0.011155590040095595,
       "STREAK_DOWN": 0.0,
       "ANOMALY": 0.0,
-      "DISAGREEMENT": -0.001116684974233061,
-      "CALM_STREAK": -0.003776808720197186
+      "DISAGREEMENT": -0.006365758139015369,
+      "CALM_STREAK": -0.008861665070885746
     }
   },
   "pending": [
     {
-      "date": "2026-12-24",
-      "pool": "EUPHORIC",
+      "date": "2026-12-30",
+      "pool": "FEARFUL",
       "eligibility": {
-        "RET_UP": 0.35416067512761273,
-        "RET_DOWN": 0.0,
-        "VOL_SPIKE": 0.33999999999999997,
-        "VIX_SPIKE": 0.0,
-        "STREAK_UP": 1.0,
-        "STREAK_DOWN": 0.0,
+        "RET_UP": 0.0,
+        "RET_DOWN": 0.32640965238588115,
+        "VOL_SPIKE": 0.6559999999999999,
+        "VIX_SPIKE": 0.2723333333333333,
+        "STREAK_UP": 0.0,
+        "STREAK_DOWN": 0.6,
         "ANOMALY": 0.0,
-        "DISAGREEMENT": 0.6193771626297577,
-        "CALM_STREAK": 0.6
+        "DISAGREEMENT": 0.5760517799352751,
+        "CALM_STREAK": 0.9
       }
     }
   ],
   "recent_alertas": [
     false,
-    false,
     true,
     false,
     false,
     true,
+    false,
     false,
     false,
     false,
@@ -59,15 +59,6 @@
     false
   ],
   "mood_history": [
-    {
-      "date": "2026-11-13",
-      "mood": {
-        "CALM": 0.38421900860357633,
-        "FEARFUL": 0.2913126124515909,
-        "EUPHORIC": 0.0,
-        "CONFUSED": 0.28213481266963414
-      }
-    },
     {
       "date": "2026-11-16",
       "mood": {
@@ -327,6 +318,15 @@
         "FEARFUL": 0.32598865271171534,
         "EUPHORIC": 0.0,
         "CONFUSED": 0.31251782196482775
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "mood": {
+        "CALM": 0.06656807650226257,
+        "FEARFUL": 0.5827829453479101,
+        "EUPHORIC": 0.0,
+        "CONFUSED": 0.3569038982840363
       }
     }
   ]
