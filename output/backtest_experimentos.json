@@ -55,26 +55,26 @@
     "EXUS.MI": {
       "d1": {
         "n": 60,
-        "mae_naive": 0.007656,
-        "mae_model": 0.007834,
+        "mae_naive": 0.007642,
+        "mae_model": 0.00782,
         "mse_naive": 8.6e-05,
         "mse_model": 9.5e-05,
-        "r2": -0.1054
+        "r2": -0.1056
       },
       "d2": {
         "n": 60,
-        "mae_naive": 0.010794,
-        "mae_model": 0.011053,
+        "mae_naive": 0.01078,
+        "mae_model": 0.011039,
         "mse_naive": 0.000183,
         "mse_model": 0.0002,
-        "r2": -0.094
+        "r2": -0.0942
       },
       "d3": {
         "n": 60,
-        "mae_naive": 0.013003,
-        "mae_model": 0.013482,
+        "mae_naive": 0.012989,
+        "mae_model": 0.013468,
         "mse_naive": 0.000281,
-        "mse_model": 0.0003,
+        "mse_model": 0.000299,
         "r2": -0.0662
       }
     },

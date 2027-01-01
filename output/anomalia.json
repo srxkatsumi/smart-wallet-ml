@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "alerta": false,
   "market": {
-    "vix_hoje": 16.82,
-    "vix_ontem": 15.55,
+    "vix_hoje": 17.69,
+    "vix_ontem": 16.82,
     "regime_hoje": 1,
     "regime_ontem": 1,
-    "variacao_1d": 0.0817,
+    "variacao_1d": 0.0517,
     "transicao": false,
     "spike": false
   },
@@ -24,9 +24,9 @@
       "alerta": false
     },
     "EXUS.MI": {
-      "retorno_1d": 0.0021,
+      "retorno_1d": 0.0012,
       "atr_pct": 0.0106,
-      "multiplo_atr": 0.19,
+      "multiplo_atr": 0.11,
       "alerta": false
     },
     "LYP6.DE": {

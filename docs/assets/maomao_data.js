@@ -303,15 +303,6 @@ const MAOMAO_DATA = {
   "market": {
     "mood_history": [
       {
-        "date": "2026-11-16",
-        "mood": {
-          "CALM": 0.0,
-          "FEARFUL": 0.6759759889558495,
-          "EUPHORIC": 0.0,
-          "CONFUSED": 0.33341606533224616
-        }
-      },
-      {
         "date": "2026-11-17",
         "mood": {
           "CALM": 0.0,
@@ -570,6 +561,15 @@ const MAOMAO_DATA = {
           "FEARFUL": 0.5827829453479101,
           "EUPHORIC": 0.0,
           "CONFUSED": 0.3569038982840363
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "mood": {
+          "CALM": 0.21174733686352115,
+          "FEARFUL": 0.5860751449172091,
+          "EUPHORIC": 0.0,
+          "CONFUSED": 0.37709322676595913
         }
       }
     ],
