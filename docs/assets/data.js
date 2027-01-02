@@ -31,9 +31,9 @@ const SITE_DATA = {
   },
   "tendencia": {
     "estado": "ok",
-    "n": 138,
-    "acc_recente": 0.5145,
-    "delta_vs_periodo_anterior": 0.0145
+    "n": 132,
+    "acc_recente": 0.5379,
+    "delta_vs_periodo_anterior": 0.0833
   },
   "favoritos": {
     "EUNN.DE": {
@@ -23519,15 +23519,15 @@ const SITE_DATA = {
         "mae_model": 0.00782,
         "mse_naive": 8.6e-05,
         "mse_model": 9.5e-05,
-        "r2": -0.1056
+        "r2": -0.1055
       },
       "d2": {
         "n": 60,
         "mae_naive": 0.01078,
-        "mae_model": 0.011039,
+        "mae_model": 0.011002,
         "mse_naive": 0.000183,
-        "mse_model": 0.0002,
-        "r2": -0.0942
+        "mse_model": 0.000199,
+        "r2": -0.0873
       },
       "d3": {
         "n": 60,
@@ -23776,7 +23776,7 @@ const SITE_DATA = {
     }
   },
   "anomalia": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "alerta": false,
     "market": {
       "vix_hoje": 17.69,
